@@ -1,0 +1,11 @@
+"Simulation","Method","Selected","True_UEGs","False_genes","FDR_pct"
+"Count model","U-score",20,19.86,0.14,0.7
+"Count model","Wilcoxon workflow, by log2 fold change",20,12.75,7.25,36.25
+"Count model","Wilcoxon, default filters of Seurat, by log2 fold change",20,11.21,8.79,43.95
+"Count model","COSG",20,17.91,2.09,10.45
+"Count model","Cepo",20,7.21,12.79,63.95
+"Splatter","U-score",20,17.89,2.11,10.55
+"Splatter","Wilcoxon workflow, by log2 fold change",20,16.84,3.16,15.8
+"Splatter","Wilcoxon, default filters of Seurat, by log2 fold change",20,15.88,4.12,20.6
+"Splatter","COSG",20,18.93,1.07,5.35
+"Splatter","Cepo",20,11.82,8.18,40.9

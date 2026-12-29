@@ -1,3 +1,11 @@
 ^Umethod\.Rproj$
 ^\.Rproj\.user$
 ^LICENSE\.md$
+^analysis_pipeline$
+^simulations$
+^pages$
+^images$
+^index\.(Rmd|html)$
+^google.*\.html$
+^sitemap\.xml$
+^inst/extdata$

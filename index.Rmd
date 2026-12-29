@@ -1,333 +1,218 @@
 ---
-title: "U-method: Installation and Tutorial"
-author: "Yaniv Stein"
-date: "2025-06-08"
+title: "The U-method: A Practical Guide to Finding Cluster-Specific Markers"
 output:
   html_document:
-    theme: darkly
+    theme: default
+    highlight: default
+    mathjax: null
     toc: true
-    toc_float: true
-    highlight: zenburn
+    toc_float:
+      collapsed: false
+      smooth_scroll: false
+    toc_depth: 1
+    css: pages/style.css
+    includes:
+      in_header: pages/description.html
+      before_body: pages/nav.html
+      after_body: pages/footer.html
 ---
 
-# U-method: Identify Unique Markers in Single-Cell and Spatial Data
+```{r, include=FALSE}
+knitr::opts_chunk$set(warning = FALSE, message = FALSE, out.width = "100%", dpi = 120, fig.path = "images/")
 
-**U-method** is an R package for identifying unique markers in single-cell datasets and visualizing them using high-resolution Visium HD spatial data. The method is designed for fast, interpretable marker detection and downstream spatial analysis.
-
-## Reference Dataset
-
-This tutorial uses a reanalyzed dataset from:
-
-- **Lee, Hae-Ock, et al. Nature Genetics (2020)**  
-  *"Lineage-dependent gene expression programs influence the immune landscape of colorectal cancer."*  
-  ArrayExpress: [E-MTAB-8410](https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-8410/)
-
-## Installation
-
-To install **U-method** from GitHub:
-
-```{r, eval=FALSE}
-# Install devtools if you haven't already
-install.packages("devtools")
-
-# Install Umethod package from GitHub
-devtools::install_github("YanuvS-Dev/Umethod")
-
-# Load the package
-library(Umethod)
-```
-
-
-## Timing the U-method
-
-We include benchmark results to highlight the speed and efficiency of the U-method — 
-from detecting robust markers to generating spatial and single-cell classifications. 
-
-Thanks to its lightweight and scalable implementation, the U-method is ideally suited 
-for integration into machine learning pipelines and large-scale data workflows.
-
-```{r setup-timer, include=FALSE}
-start_time <- Sys.time()
-```
-
-## FindUniqueMarkers Algorithm
-
-The `FindUniqueMarkers` function identifies the most **unique markers** for each cluster in a Seurat object.
-
-```{r, echo=FALSE}
-knitr::include_graphics("C:/myGithub/Umethod/images/UmethodImage.png")
-```
-
-## 1. Load Example Data
-
-```{r, warning=FALSE, message=FALSE}
-# Load the U-method package
 library(Umethod)
 library(Seurat)
-library(reshape2)
-library(scales)
-library(Matrix)
-
-# Optional - plotting results
-library(cowplot)
 library(ggplot2)
-library(arrow)
+library(cowplot)
+library(knitr)
 
-# Load the published dataset
-rds_url <- "https://github.com/YanuvS-Dev/Umethod/raw/master/inst/extdata/ColonSinglecellDataLeesUmethodSubsampled10.rds"
+seurat_Full <- readRDS("inst/extdata/ColonSinglecellDataLeesUmethodSubsampled10.rds")
+```
+
+The U-method identifies **uniquely expressed genes (UEGs)** within any clustering of scRNA-seq data. For each gene and each cluster, it compares the detection probability in that cluster with the highest detection probability in any other cluster. The UEGs can then be projected onto Visium HD tissue sections, by averaging the raw expression of the top UEGs of each cluster.
+
+This tutorial shows the workflow of the [paper](https://doi.org/10.64898/2026.03.31.715470) on a small example.
+
+
+# The U-score
+
+::: {.formula}
+U-score = P~in~ − P~out~
+:::
+
+**P~in~** is the detection probability in the target cluster: the share of its cells with at least one count of the gene. **P~out~** is the highest detection probability in any other cluster.
+
+The U-score ranges from −1 to 1. A value near 1 means that the gene is frequently detected in the cluster, and rarely or never in any other cluster. Scores near 0 indicate low specificity, and negative values mean that the detection probability is higher in another cluster.
+
+We use **U > 0.2** as a practical threshold. Such a gene is detected in a proportion of cells that is more than 20 percentage points higher in the target cluster than in any other cluster. UEG means preferential detection in one cluster, and not that other clusters never express the gene.
+
+The U-score compares detection, and not expression magnitude. When differences in magnitude are relevant, use conventional differential expression approaches, independently or in combination with the U-method.
+
+
+# Install
+
+```{r, eval=FALSE}
+install.packages("remotes")
+remotes::install_github("YanuvS-Dev/Umethod")
+```
+
+
+# 1. Load the example
+
+The example holds `r format(ncol(seurat_Full), big.mark = ",")` cells, a 10% subsample of the colorectal cancer dataset of [Lee et al.](https://doi.org/10.1038/s41588-020-0636-z) (tumors and matched normal mucosa), with the cell types of the paper (Figure 1F).
+
+```{r, eval=FALSE}
+library(Umethod)
+library(Seurat)
+library(ggplot2)
+library(cowplot)
+
+options(timeout = 600)   # the file has 71 MB
+rds_url <- paste0("https://github.com/YanuvS-Dev/Umethod/raw/master/inst/extdata/",
+                  "ColonSinglecellDataLeesUmethodSubsampled10.rds")
 seurat_Full <- readRDS(url(rds_url, "rb"))
 ```
 
-```{r, warning=FALSE, message=FALSE,echo = F}
-levels(seurat_Full$Celltype)[c(5,7,9,11,15)] <- c("Sox6+ Fibro","CAF else","Macrophage","B-cells","Small Else")
+```{r umap, fig.width=8, fig.height=6, out.width="72%"}
+DimPlot(
+  object = seurat_Full,
+  reduction = "UMAP_on_harmony",
+  group.by = "Celltype",
+  label = TRUE,
+  repel = TRUE
+) + NoLegend() + coord_fixed() + ggtitle(NULL)
 ```
-## 2. Identify Unique Markers
 
-```{r, warning=FALSE, message=FALSE}
+For your own data you need a Seurat object with a column of cell groups, and this column has to be a factor. The U-method works on any clustering, and also on groups from the metadata. It takes the groups as given, so its results depend on their quality.
+
+
+# 2. Find the UEGs
+
+```{r}
 UmethodResults <- FindUniqueMarkers(
   obj = seurat_Full,
   group_by = "Celltype",
   Uscore = 0.2,
-  omitCluster = c("CAF else", "Small Else")
+  n = 5,
+  omitCluster = c("Stroma Else", "Small immune/Neuron")
 )
 ```
 
-## 3. Plot Top U-Markers (UMAP, DotPlot, FeaturePlot)
+`omitCluster` is for mixed groups. They express markers of several cell types and do not support a stable identification of UEGs, so they are left out of the calculation of P~out~. Their cells stay in the dataset.
 
-```{r, fig.width=27, fig.height=14, out.width='100%', dpi=300, warning=FALSE, message=FALSE}
-plot_grid(
-  plot_grid(
-    DimPlot(object = seurat_Full, reduction = "UMAP_on_harmony", pt.size = 0.5, group.by = "Celltype"),
-    DotPlot(seurat_Full, features = c(UmethodResults$gene_set), group.by = "Celltype", scale = FALSE) +
-      theme(axis.text.x = element_text(angle = 90, vjust = -0.0001)),
-    ncol = 1
-  ),
-  FeaturePlot(
-    object = seurat_Full,
-    features = UmethodResults$gene_set[1, ],
-    cols = c("gray", "blue"),
-    reduction = "UMAP_on_harmony",
-    ncol = 3,
-    order = TRUE
-  ),
-  ncol = 2
-)
+The result has two tables. `gene_set` holds the top `n` UEGs of each cluster, ranked by U-score:
+
+```{r, eval=FALSE}
+UmethodResults$gene_set
 ```
 
-```{r, echo=TRUE}
-cat("Time to load the data, apply the U-method, and generate UMAP plots: ", round(difftime(Sys.time(), start_time, units = "secs"), 2), "seconds
-")
+```{r, echo=FALSE}
+clusters <- setdiff(levels(seurat_Full$Celltype), c("Stroma Else", "Small immune/Neuron"))
+kable(data.frame(Cluster = clusters, UEGs = apply(UmethodResults$gene_set[, clusters], 2, function(x) paste(x[!is.na(x)], collapse = ", "))), row.names = FALSE)
+```
+
+`gene_list_long` holds the U-score, P~in~ and P~out~ of all genes in each cluster:
+
+```{r}
+head(UmethodResults$gene_list_long, 3)
+```
+
+An unscaled dot plot shows the top UEGs. The size of a dot is the proportion of the cells that express the gene. The two groups that were left out are in red.
+
+```{r dotplot, fig.width=14, fig.height=6.4}
+label_color <- ifelse(levels(seurat_Full$Celltype) %in% c("Stroma Else", "Small immune/Neuron"),
+                      "red", "black")
+
+DotPlot(
+  object = seurat_Full,
+  features = c(UmethodResults$gene_set),
+  group.by = "Celltype",
+  cols = c("lightgrey", "purple3"),
+  scale = FALSE
+) +
+  theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1),
+        axis.text.y = element_text(color = label_color),
+        legend.position = "top") +
+  labs(x = NULL, y = NULL)
 ```
 
 
-## Visualizing Markers on Visium HD
+# 3. Optional thresholds and tests
 
-### Load Visium HD Data
+**Detection thresholds.** A gene detected in 80% of the cells of its cluster and in 50% of the strongest competing cluster has the same U-score as a gene detected in 30% and 0%. Two optional thresholds separate such genes: `P_in.thersh` is the lowest P~in~, and `P_out.thersh` the highest P~out~. For example, only genes that at most 20% of the cells of any other cluster express:
 
-To visualize marker expression spatially, the U-method integrates Seurat metadata with high-resolution Visium HD spatial transcriptomic data. In this tutorial, we use two real colorectal cancer samples:
+```{r, eval=FALSE}
+FindUniqueMarkers(obj = seurat_Full, group_by = "Celltype", Uscore = 0.2,
+                  omitCluster = c("Stroma Else", "Small immune/Neuron"),
+                  P_out.thersh = 0.2)
+```
 
-- **NAT5 (normal adjacent tissue)** — a healthy reference region.
-- **CRC5 (tumor tissue)** — a malignant region from the same patient.
+A gene counts as detected in a cell when its count is above `threshold`, which is 0 by default.
 
-We use 8µm-binned versions of the data here due to GitHub storage constraints. However, the U-method is designed to work directly on full-resolution (2µm) Visium HD data, achieving >95% unique spot assignment.
+**Statistical tests.** The U-score threshold can be combined with one of two tests. They do not change the ranking by U-score.
 
-To run the spatial pipeline, two essential files are needed for each sample:
+| Test | What it evaluates |
+|:------------------------|:--------------------------------------------------------------|
+| `test = "z-score"`, the default | How extreme the U-score of a gene is, relative to all U-scores in the same cluster |
+| `test = "PairMax"` | Whether the detection probability is significantly higher in the target cluster than in every other cluster |
 
-1. The filtered gene expression matrix (`filtered_feature_bc_matrix/`)
-2. The spatial barcode metadata file (`tissue_positions.parquet`)
+For example, the genes with U > 0.2 and an adjusted PairMax p-value below 0.05:
 
-Example data used here was originally published by:
+```{r, eval=FALSE}
+FindUniqueMarkers(obj = seurat_Full, group_by = "Celltype", Uscore = 0.2,
+                  omitCluster = c("Stroma Else", "Small immune/Neuron"),
+                  test = "PairMax", method = "BH", p.threshold = 0.05)
+```
 
-**Oliveira, Michelli F., et al. (2024)**  
-*Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high-definition spatial profiling.*  
-bioRxiv. DOI: 2024-06
+The p-values of the z-score test are approximate measures, and PairMax treats the cells as independent observations. When the clusters were found in the same data, the statistical significance may be overestimated. We therefore use the U-score as the primary criterion.
 
 
-## 4. Load Visium HD Data — Normal Sample (NAT5, 8µm)
+# 4. Project the UEGs onto Visium HD
 
-```{r, warning=FALSE, message=FALSE}
-counts_matrix <- Read10X("C:/myGithub/Uemethod_Bigfiles/VisiumHDcolon/NAT5/8um/filtered_feature_bc_matrix/")
-poaraq <- read_parquet("C:/myGithub/Uemethod_Bigfiles/VisiumHDcolon/NAT5/8um/spatial/tissue_positions.parquet")
+The colorectal sections of the paper are public data of [10x Genomics](https://www.10xgenomics.com/platforms/visium/product-family/dataset-human-crc). This example uses the 8 micrometer bins of a normal adjacent sample (NAT5) and of a tumor sample (CRC5).
 
-seurat_object <- CreateImageData(
+```{r, eval=FALSE}
+library(arrow)
+
+counts_matrix <- Read10X("visium_hd/NAT5/8um/filtered_feature_bc_matrix/")
+poaraq <- read_parquet("visium_hd/NAT5/8um/spatial/tissue_positions.parquet")
+
+# Counts of the UEGs and the position of every spot
+seurat_NAT5 <- CreateImageData(
   counts_matrix = counts_matrix,
   poaraq = poaraq,
   markers = c(UmethodResults$gene_set)
 )
-```
 
-## 5. Compute Signature Scores for Normal Sample
-
-```{r, warning=FALSE, message=FALSE}
-datainput_control <- UmethodSignatureMap(
-  seurat_object = seurat_object,
+# Average expression of the UEGs of each cluster in every spot
+map_NAT5 <- UmethodSignatureMap(
+  seurat_object = seurat_NAT5,
   gene_set = UmethodResults$gene_set
 )
-```
 
-## 6. Plot Spatial Signatures — Normal Sample
-
-```{r, warning=FALSE, message=FALSE, fig.width=27, fig.height=14, out.width='100%', dpi=300}
-g <- list()
-for (i in datainput_control$Classlist) {
-  index <- which(datainput_control$Classlist == i)
-  g[[index]] <- ggplot(
-    datainput_control$signatureLong[
-      datainput_control$signatureLong$Class == i &
-        !is.na(datainput_control$signatureLong$value),
-    ],
-    aes(
-      x = pxl_col_in_fullres,
-      y = pxl_row_in_fullres,
-      color = Class,
-      alpha = value / max(value)
-    )
-  ) +
-    geom_point(size = 1) +
-    theme_void() +
-    scale_y_reverse() +
-    scale_color_manual(values = datainput_control$signature_colors[index]) +
-    theme(
-      plot.background = element_rect(fill = "black"),
-      legend.position = "right",
-      legend.text = element_text(color = "white", face = "bold", size = 20, angle = 90)
-    ) +
-    scale_alpha(guide = "none")
-}
-
-# Reorder plot list: put Epithelial and Cancer first (manually found positions)
-plot_grid(g[[12]], g[[13]], g[[1]], g[[2]], g[[3]], g[[4]], g[[5]], g[[7]], g[[8]], g[[9]], g[[10]],g[[11]], ncol = 3)
-```
-
-## 7. Load Visium HD Data — Tumor Sample (CRC5, 8µm)
-
-```{r, warning=FALSE, message=FALSE}
-counts_matrix <- Read10X("C:/myGithub/Uemethod_Bigfiles/VisiumHDcolon/CRC5/8um/filtered_feature_bc_matrix/")
-poaraq <- read_parquet("C:/myGithub/Uemethod_Bigfiles/VisiumHDcolon/CRC5/8um/spatial/tissue_positions.parquet")
-
-seurat_object <- CreateImageData(
-  counts_matrix = counts_matrix,
-  poaraq = poaraq,
-  markers = c(UmethodResults$gene_set)
+# One map for each cluster. For an exact scale bar see um_per_px in ?MakeVisiumPanels
+panels_NAT5 <- MakeVisiumPanels(
+  map_NAT5,
+  point_size = 0.01,
+  scalebar_um = 500,
+  labels = sub("Signature.", "", map_NAT5$Classlist, fixed = TRUE)
 )
+plot_grid(plotlist = panels_NAT5$plots, ncol = 4)
 ```
 
-## 8. Compute Signature Scores for Tumor Sample
+The value of a spot is the raw average expression of the top five UEGs of the cluster. Each spot is scored independently, without smoothing, scaling or deconvolution. Only spots with counts are drawn.
 
-```{r, warning=FALSE, message=FALSE}
-datainput_crc <- UmethodSignatureMap(
-  seurat_object = seurat_object,
-  gene_set = UmethodResults$gene_set
-)
+```{r, echo=FALSE, fig.cap="**Normal adjacent colon (NAT5).** Epithelial cells, plasma cells and ADAMDEC1+ fibroblasts appear in close proximity and form a structured mucosal layer. Scale bar 500 micrometers."}
+include_graphics("images/visium_NAT5.jpg")
 ```
 
-## 9. Plot Spatial Signatures — Tumor Sample
-
-```{r, warning=FALSE, message=FALSE, fig.width=27, fig.height=14, out.width='100%', dpi=300}
-g <- list()
-for (i in datainput_crc$Classlist) {
-  index <- which(datainput_crc$Classlist == i)
-  g[[index]] <- ggplot(
-    datainput_crc$signatureLong[
-      datainput_crc$signatureLong$Class == i &
-        !is.na(datainput_crc$signatureLong$value),
-    ],
-    aes(
-      x = pxl_col_in_fullres,
-      y = pxl_row_in_fullres,
-      color = Class,
-      alpha = value / max(value)
-    )
-  ) +
-    geom_point(size = 1) +
-    theme_void() +
-    scale_y_reverse() +
-    scale_color_manual(values = datainput_crc$signature_colors[index]) +
-    theme(
-      plot.background = element_rect(fill = "black"),
-      legend.position = "right",
-      legend.text = element_text(color = "white", face = "bold", size = 20, angle = 90)
-    ) +
-    scale_alpha(guide = "none")
-}
-
-# Reorder plot list: put Epithelial and Cancer first (manually found positions)
-plot_grid(g[[12]], g[[13]], g[[1]], g[[2]], g[[3]], g[[4]], g[[5]], g[[7]], g[[8]], g[[9]], g[[10]],g[[11]], ncol = 3)
+```{r, echo=FALSE, fig.cap="**Colorectal tumor (CRC5).** The signals are more intermixed and less distinctly layered. Scale bar 500 micrometers."}
+include_graphics("images/visium_CRC5.jpg")
 ```
 
-```{r, echo=TRUE}
-cat("Total time to run U-method and render both Visium HD panels: ", round(difftime(Sys.time(), start_time, units = "secs"), 2), "seconds
-")
-```
-
-## Notes on Signature Expression
-
-- **Normal Samples:** CAF signature is not expressed.
-- **Tumor Samples:** Cancer signature expression becomes distinct from Epithelial only in tumor tissue.
-- The U-method enables robust class detection with minimal preprocessing power and time.
-
-## 10. Interactive Spatial Map (CRC vs Normal) - The plotly way
-
-To explore the spatial classification interactively, the U-method outputs can be plotted using `plotly::plot_ly()`. Below is an example that visualizes both CRC and normal samples side-by-side using high-performance WebGL scatter plots (`scattergl`).
-
-Each spot is colored by its top signature classification, and a single legend is shared between both samples for consistency.
-
-```{r, warning=FALSE, message=FALSE}
-library(plotly)
-
-# Use consistent color scale
-shared_colors <- datainput_crc$signature_colors
-
-# Build CRC plot
-p_crc <- plot_ly(
-  data = datainput_crc$highest_score_data,
-  x = ~pxl_col_in_fullres,
-  y = ~pxl_row_in_fullres,
-  type = 'scattergl',
-  mode = 'markers',
-  color = ~Class,
-  colors = shared_colors,
-  marker = list(size = 4, opacity = 0.8),
-  showlegend = TRUE
-) %>%
-  layout(
-    width = 1200,
-    height = 700,
-    title = list(
-      text = "CRC Sample",
-      font = list(color = "white", size = 18)
-    ),
-    xaxis = list(
-      showgrid = FALSE,
-      zeroline = FALSE,
-      showticklabels = FALSE,
-      title = ''
-    ),
-    yaxis = list(
-      autorange = "reversed",
-      showgrid = FALSE,
-      zeroline = FALSE,
-      showticklabels = FALSE,
-      title = ''
-    ),
-    plot_bgcolor = 'black',
-    paper_bgcolor = 'black',
-    margin = list(l = 250),  # Leave space for legend
-    legend = list(
-      x = 0,                # Start at left edge of plot area
-      xanchor = "right",    # Pull legend into margin area
-      y = 1,
-      font = list(color = "white", size = 12),
-      orientation = "v",
-      itemsizing = "constant"  # Ensures legend dots scale with trace markers
-    )
-  )
-
-# Display - Github limits the size of this file so it isn't shown here
-# p_crc 
-```
+`map_NAT5$highest_score_data` assigns each spot to the signature with the highest average expression (winner-takes-all).
 
 
-## Citation
+# Cite
 
-Stein Y. *The U-method: Leveraging expression probability for robust biological marker detection.* Department of Biomolecular Sciences, Weizmann Institute of Science. (Unpublished yet)
+Stein Y, Lavon H, Hindi Malowany M, Arpinati L, Scherz-Shouval R. The U-method: Leveraging expression probability for robust biological marker detection. bioRxiv 2026. <https://doi.org/10.64898/2026.03.31.715470>

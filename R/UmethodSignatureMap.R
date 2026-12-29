@@ -5,7 +5,7 @@
 #' @param seurat_object A Seurat object containing expression and spatial metadata.
 #' @param gene_set A matrix of top marker genes per cluster (from \link{FindUniqueMarkers} output, element \code{[[2]]}).
 #' @param color_palette Optional color vector; defaults to hue-based palette sized to non-empty clusters.
-#' @param statistics Logical; if TRUE, prints overlap statistics.
+#' @param statistics Logical; if TRUE, prints a line when each signature is finished.
 #'
 #' @return A list with:
 #'   - highest_score_data: one signature per pixel (max expression)
@@ -49,20 +49,10 @@ UmethodSignatureMap <- function(seurat_object,
   rownames(signature_df) <- rownames(seurat_object@meta.data)
 
   # Add to metadata
-  seurat_object <- AddMetaData(seurat_object, signature_df)
+  seurat_object <- Seurat::AddMetaData(seurat_object, signature_df)
 
   # Build beforemelt data frame
   beforemelt <- seurat_object@meta.data[, c("pxl_row_in_fullres", "pxl_col_in_fullres", colnames(signature_df))]
-
-  if (statistics) {
-    signature_overlap_count <- apply(beforemelt[, grep(names(beforemelt), pattern = "Signature")], 1, function(x) {
-      length(which(x > 0))
-    })
-    if (sum(signature_overlap_count > 0) > 0) {
-      ratio <- sum(signature_overlap_count == 1) / sum(signature_overlap_count > 0)
-      cat(round(ratio, 3), "Unique spot probability (non-overlapping)\n")
-    }
-  }
 
   # Melt into long format
   signatureLong <- reshape2::melt(beforemelt, id.vars = c("pxl_row_in_fullres", "pxl_col_in_fullres"))

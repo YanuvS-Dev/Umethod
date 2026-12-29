@@ -1,0 +1,9 @@
+"Test","Detection_probability","p_values","Below_0.05_pct"
+"z-score test","lowest third",200040,0
+"z-score test","middle third",200000,1.023
+"z-score test","highest third",199960,5.193
+"z-score test","all genes",600000,2.072
+"PairMax","lowest third",200040,0.078
+"PairMax","middle third",200000,0.175
+"PairMax","highest third",199960,0.239
+"PairMax","all genes",600000,0.164

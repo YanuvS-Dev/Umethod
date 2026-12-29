@@ -1,0 +1,4 @@
+"Counts","Selected","True_UEGs","Power_pct","False_genes","FDR_pct","New_markers_pct","Selected_without_UEGs"
+"all",19.28,17.48,87.4,1.8,8.843,,1.84
+"half",18.33,17.1,85.5,1.23,6.393,4.855,1.43
+"quarter",16.61,15.88,79.4,0.73,4.216,4.455,0.89

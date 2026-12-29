@@ -16,7 +16,8 @@ FindUniqueMarkers(
   omitCluster = NULL,
   method = "none",
   Uscore = 0,
-  n = 3
+  n = 3,
+  test = "z-score"
 )
 }
 \arguments{
@@ -34,15 +35,17 @@ FindUniqueMarkers(
 
 \item{P_out.thersh}{Maximum probability of gene expression in other clusters for filtering. Default is 1.}
 
-\item{varfeatures}{A vector of genes to include in the analysis. If NULL, all genes in the selected assay are used.}
+\item{varfeatures}{A vector of genes to include in the analysis, in any order. Genes that are not in the object are ignored. If NULL, all genes in the selected assay are used.}
 
 \item{omitCluster}{A vector of cluster names to exclude, useful for omitting small or mixed clusters.}
 
 \item{method}{P-value adjustment method. Set to "none" for raw p-values. Default is "none".}
 
-\item{Uscore}{Minimum U-score threshold for \code{gene_set}. Default is 0.}
+\item{Uscore}{Minimum U-score threshold for \code{gene_set}. Default is 0, for a first look at all clusters. For selecting markers use 0.2.}
 
 \item{n}{Number of genes per cluster to include in \code{gene_set}. Default is 3.}
+
+\item{test}{Test used for the p-values. "z-score" compares the U-score of a gene to all other genes in the cluster. "PairMax" is a one-sided proportion test of the cluster against each other cluster, the highest p-value is used. Default is "z-score".}
 }
 \value{
 A list with:

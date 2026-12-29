@@ -18,7 +18,7 @@ UmethodSignatureMap(
 
 \item{color_palette}{Optional color vector; defaults to hue-based palette sized to non-empty clusters.}
 
-\item{statistics}{Logical; if TRUE, prints overlap statistics.}
+\item{statistics}{Logical; if TRUE, prints a line when each signature is finished.}
 }
 \value{
 A list with:

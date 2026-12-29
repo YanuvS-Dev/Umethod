@@ -2,6 +2,7 @@
 
 export(CreateImageData)
 export(FindUniqueMarkers)
+export(MakeVisiumPanels)
 export(UmethodSignatureMap)
 importFrom(stats,p.adjust)
 importFrom(stats,pnorm)

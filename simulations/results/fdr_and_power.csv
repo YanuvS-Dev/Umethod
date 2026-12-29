@@ -1,0 +1,387 @@
+"Simulation","UEGs_per_cluster","DEGs_per_cluster","Cells_in_cluster","Counts","Labels","Compared_clusters","Method","Clusters","Selected","True_UEGs","False_genes","FDR_pct","Power_pct","Clusters_with_a_gene_pct","Other_DEGs_selected_pct","Selected_without_difference_pct"
+"Count model",0,0,"300","all","Simulated","all","U > 0.2",100,0,0,0,0,,0,,
+"Count model",0,0,"300","all","Simulated","all","U > 0.2 and PairMax",100,0,0,0,0,,0,,
+"Count model",0,0,"300","all","Simulated","all","U > 0.2 and z-score test",100,0,0,0,0,,0,,
+"Count model",0,0,"300","all","Simulated","all","PairMax",100,0,0,0,0,,0,,
+"Count model",0,0,"300","all","Simulated","all","Wilcoxon workflow",100,0.03,0,0.03,3,,3,,100
+"Count model",0,0,"300","all","Simulated","all","Wilcoxon, BH",100,0.16,0,0.16,15,,15,,100
+"Count model",0,0,"300","all","Simulated","all","Cepo",100,0.01,0,0.01,1,,1,,
+"Count model",0,50,"300","all","Simulated","all","U > 0.2",100,0,0,0,0,,0,0,
+"Count model",0,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,0,0,0,0,,0,0,
+"Count model",0,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,0,0,0,0,,0,0,
+"Count model",0,50,"300","all","Simulated","all","PairMax",100,0.83,0,0.83,56,,56,1.66,0
+"Count model",0,50,"300","all","Simulated","all","Wilcoxon workflow",100,2.26,0,2.26,89,,89,4.26,5.752
+"Count model",0,50,"300","all","Simulated","all","Wilcoxon, BH",100,30.88,0,30.88,100,,100,54.46,11.82
+"Count model",0,500,"300","all","Simulated","all","U > 0.2",100,0,0,0,0,,0,0,
+"Count model",0,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,0,0,0,0,,0,0,
+"Count model",0,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,0,0,0,0,,0,0,
+"Count model",0,500,"300","all","Simulated","all","PairMax",100,18.85,0,18.85,100,,100,3.77,0
+"Count model",0,500,"300","all","Simulated","all","Wilcoxon workflow",100,25.29,0,25.29,100,,100,5.042,0.316
+"Count model",0,500,"300","all","Simulated","all","Wilcoxon, BH",100,332.55,0,332.55,100,,100,62.374,6.219
+"Count model",5,50,"300","all","Simulated","all","U > 0.2",100,4.69,4.69,0,0,93.8,100,0,0
+"Count model",5,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,4.69,4.69,0,0,93.8,100,0,0
+"Count model",5,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,4.69,4.69,0,0,93.8,100,0,0
+"Count model",5,50,"300","all","Simulated","all","PairMax",100,6.22,4.98,1.24,17.743,99.6,100,2.756,0
+"Count model",5,50,"300","all","Simulated","all","Wilcoxon workflow",100,6.73,4.32,2.41,33.811,86.4,100,5.222,0.892
+"Count model",5,50,"300","all","Simulated","all","Wilcoxon, BH",100,35.73,5,30.73,85.897,100,100,59.133,11.531
+"Count model",5,50,"300","all","Simulated","all","COSG",100,5,4.6,0.4,8,92,100,0.889,0
+"Count model",5,500,"300","all","Simulated","all","U > 0.2",100,4.71,4.7,0.01,0.167,94,100,0.002,0
+"Count model",5,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,4.71,4.7,0.01,0.167,94,100,0.002,0
+"Count model",5,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,2.94,2.94,0,0,58.8,98,0,0
+"Count model",5,500,"300","all","Simulated","all","PairMax",100,26.4,5,21.4,80.11,100,100,4.323,0
+"Count model",5,500,"300","all","Simulated","all","Wilcoxon workflow",100,29.7,4.07,25.63,85.866,81.4,100,5.172,0.101
+"Count model",5,500,"300","all","Simulated","all","Wilcoxon, BH",100,334.05,5,329.05,98.502,100,100,62.115,6.46
+"Count model",5,500,"300","all","Simulated","all","COSG",100,5,4.18,0.82,16.4,83.6,100,0.166,0
+"Count model",5,500,"300","all","Simulated","all","Cepo",100,258.46,5,253.46,98.064,100,100,,
+"Count model",20,50,"300","all","Simulated","all","U > 0.2",100,18.84,18.84,0,0,94.2,100,0,0
+"Count model",20,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,18.84,18.84,0,0,94.2,100,0,0
+"Count model",20,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,18.17,18.17,0,0,90.85,100,0,0
+"Count model",20,50,"300","all","Simulated","all","PairMax",100,21.18,19.96,1.22,5.514,99.8,100,4.067,0
+"Count model",20,50,"300","all","Simulated","all","Wilcoxon workflow",100,17.94,16.31,1.63,8.785,81.55,100,5.2,0.39
+"Count model",20,50,"300","all","Simulated","all","Wilcoxon, BH",100,41.76,20,21.76,51.758,100,100,57.633,10.704
+"Count model",20,50,"300","all","Simulated","all","COSG",100,20,18.6,1.4,7,93,100,4.667,0
+"Count model",20,500,"300","all","Simulated","all","U > 0.2",100,19.07,19.05,0.02,0.103,95.25,100,0.004,0
+"Count model",20,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,19.07,19.05,0.02,0.103,95.25,100,0.004,0
+"Count model",20,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,12.38,12.38,0,0,61.9,100,0,0
+"Count model",20,500,"300","all","Simulated","all","PairMax",100,44.62,19.99,24.63,54.436,99.95,100,5.131,0
+"Count model",20,500,"300","all","Simulated","all","Wilcoxon workflow",100,41.8,16.66,25.14,59.787,83.3,100,5.233,0.048
+"Count model",20,500,"300","all","Simulated","all","Wilcoxon, BH",100,339.64,20,319.64,94.108,100,100,62.252,6.133
+"Count model",20,500,"300","all","Simulated","all","COSG",100,20,17.91,2.09,10.45,89.55,100,0.435,0
+"Count model",20,500,"300","all","Simulated","all","Cepo",100,267.52,20,247.52,92.519,100,100,,
+"Count model",0,500,"50 to 750","all","Simulated","all","U > 0.2",100,0.87,0,0.87,35,,35,0.166,4.598
+"Count model",0,500,"50 to 750","all","Simulated","all","U > 0.2 and PairMax",100,0.1,0,0.1,6,,6,0.02,0
+"Count model",0,500,"50 to 750","all","Simulated","all","U > 0.2 and z-score test",100,0,0,0,0,,0,0,
+"Count model",0,500,"50 to 750","all","Simulated","all","PairMax",100,0.2,0,0.2,7,,7,0.04,0
+"Count model",0,500,"50 to 750","all","Simulated","all","Wilcoxon workflow",100,60.93,0,60.93,100,,100,11.708,3.923
+"Count model",0,500,"50 to 750","all","Simulated","all","Wilcoxon, BH",100,300.91,0,300.91,100,,100,54.826,8.9
+"Count model",0,500,"50 to 750","all","Simulated","all","Cepo",100,216.1,0,216.1,100,,100,,
+"Count model",20,500,"50 to 750","all","Simulated","all","U > 0.2",300,19.4,18.4,1,4.712,92,100,0.191,0.43
+"Count model",20,500,"50 to 750","all","Simulated","all","U > 0.2 and PairMax",300,17.46,17.2,0.26,1.455,86,100,0.053,0.038
+"Count model",20,500,"50 to 750","all","Simulated","all","U > 0.2 and z-score test",300,11.403,11.403,0,0,57.017,100,0,0
+"Count model",20,500,"50 to 750","all","Simulated","all","PairMax",300,18.053,17.367,0.687,3.435,86.833,100,0.141,0.055
+"Count model",20,500,"50 to 750","all","Simulated","all","Wilcoxon workflow",300,75.07,16.58,58.49,76.913,82.9,100,11.731,2.908
+"Count model",20,500,"50 to 750","all","Simulated","all","Wilcoxon, BH",300,309.823,19.943,289.88,93.452,99.717,100,54.793,8.674
+"Count model",20,500,"50 to 750","all","Simulated","all","COSG",300,20,12.22,7.78,38.9,61.1,100,1.62,0.017
+"Count model",20,500,"50 to 750","all","Simulated","all","Cepo",300,227.41,18.247,209.163,91.765,91.233,100,,
+"Count model",0,500,"50","all","Simulated","all","U > 0.2",20,3.35,0,3.35,95,,95,0.63,5.97
+"Count model",0,500,"50","all","Simulated","all","U > 0.2 and PairMax",20,0.5,0,0.5,30,,30,0.1,0
+"Count model",0,500,"50","all","Simulated","all","U > 0.2 and z-score test",20,0,0,0,0,,0,0,
+"Count model",0,500,"50","all","Simulated","all","PairMax",20,1,0,1,35,,35,0.2,0
+"Count model",0,500,"50","all","Simulated","all","Wilcoxon workflow",20,58.45,0,58.45,100,,100,9.56,18.221
+"Count model",0,500,"50","all","Simulated","all","Wilcoxon, BH",20,225.6,0,225.6,100,,100,35.32,21.72
+"Count model",0,500,"50","all","Simulated","all","Cepo",20,136.9,0,136.9,100,,100,,
+"Count model",20,500,"50","all","Simulated","all","U > 0.2",60,21.383,17.9,3.483,16.028,89.5,100,0.642,1.871
+"Count model",20,500,"50","all","Simulated","all","U > 0.2 and PairMax",60,17.583,16.533,1.05,5.884,82.667,100,0.215,0.095
+"Count model",20,500,"50","all","Simulated","all","U > 0.2 and z-score test",60,10.533,10.533,0,0,52.667,100,0,0
+"Count model",20,500,"50","all","Simulated","all","PairMax",60,19.55,16.667,2.883,14.236,83.333,100,0.597,0.085
+"Count model",20,500,"50","all","Simulated","all","Wilcoxon workflow",60,71.583,15.8,55.783,77.829,79,100,9.632,13.341
+"Count model",20,500,"50","all","Simulated","all","Wilcoxon, BH",60,241.817,19.733,222.083,91.824,98.667,100,35.677,21.021
+"Count model",20,500,"50","all","Simulated","all","COSG",60,20,11.567,8.433,42.167,57.833,100,1.753,0.083
+"Count model",20,500,"50","all","Simulated","all","Cepo",60,144.517,12.633,131.883,91.267,63.167,100,,
+"Count model",0,500,"100","all","Simulated","all","U > 0.2",20,0.85,0,0.85,65,,65,0.17,0
+"Count model",0,500,"100","all","Simulated","all","U > 0.2 and PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"100","all","Simulated","all","U > 0.2 and z-score test",20,0,0,0,0,,0,0,
+"Count model",0,500,"100","all","Simulated","all","PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"100","all","Simulated","all","Wilcoxon workflow",20,85.3,0,85.3,100,,100,16.82,1.407
+"Count model",0,500,"100","all","Simulated","all","Wilcoxon, BH",20,295.15,0,295.15,100,,100,50.42,14.586
+"Count model",0,500,"100","all","Simulated","all","Cepo",20,177.9,0,177.9,100,,100,,
+"Count model",20,500,"100","all","Simulated","all","U > 0.2",60,19.533,18.417,1.117,5.532,92.083,100,0.229,0.085
+"Count model",20,500,"100","all","Simulated","all","U > 0.2 and PairMax",60,16.967,16.75,0.217,1.22,83.75,100,0.042,0.098
+"Count model",20,500,"100","all","Simulated","all","U > 0.2 and z-score test",60,11.65,11.65,0,0,58.25,100,0,0
+"Count model",20,500,"100","all","Simulated","all","PairMax",60,17.2,16.817,0.383,2.088,84.083,100,0.073,0.194
+"Count model",20,500,"100","all","Simulated","all","Wilcoxon workflow",60,97.517,16.633,80.883,82.894,83.167,100,16.597,1.248
+"Count model",20,500,"100","all","Simulated","all","Wilcoxon, BH",60,303.1,19.983,283.117,93.399,99.917,100,50.566,13.329
+"Count model",20,500,"100","all","Simulated","all","COSG",60,20,10.167,9.833,49.167,50.833,100,2.049,0
+"Count model",20,500,"100","all","Simulated","all","Cepo",60,192.017,18.65,173.367,90.283,93.25,100,,
+"Count model",0,500,"200","all","Simulated","all","U > 0.2",20,0.05,0,0.05,5,,5,0.01,0
+"Count model",0,500,"200","all","Simulated","all","U > 0.2 and PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"200","all","Simulated","all","U > 0.2 and z-score test",20,0,0,0,0,,0,0,
+"Count model",0,500,"200","all","Simulated","all","PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"200","all","Simulated","all","Wilcoxon workflow",20,58.45,0,58.45,100,,100,11.67,0.171
+"Count model",0,500,"200","all","Simulated","all","Wilcoxon, BH",20,310.8,0,310.8,100,,100,58.31,6.194
+"Count model",0,500,"200","all","Simulated","all","Cepo",20,217.8,0,217.8,100,,100,,
+"Count model",20,500,"200","all","Simulated","all","U > 0.2",60,18.65,18.583,0.067,0.319,92.917,100,0.014,0
+"Count model",20,500,"200","all","Simulated","all","U > 0.2 and PairMax",60,17.333,17.317,0.017,0.088,86.583,100,0.003,0
+"Count model",20,500,"200","all","Simulated","all","U > 0.2 and z-score test",60,11.483,11.483,0,0,57.417,100,0,0
+"Count model",20,500,"200","all","Simulated","all","PairMax",60,17.517,17.433,0.083,0.428,87.167,100,0.017,0
+"Count model",20,500,"200","all","Simulated","all","Wilcoxon workflow",60,72.833,16.933,55.9,76.626,84.667,100,11.615,0.206
+"Count model",20,500,"200","all","Simulated","all","Wilcoxon, BH",60,318.5,20,298.5,93.716,100,100,58.056,6.227
+"Count model",20,500,"200","all","Simulated","all","COSG",60,20,12.817,7.183,35.917,64.083,100,1.497,0
+"Count model",20,500,"200","all","Simulated","all","Cepo",60,231.933,19.95,211.983,91.39,99.75,100,,
+"Count model",0,500,"400","all","Simulated","all","U > 0.2",20,0,0,0,0,,0,0,
+"Count model",0,500,"400","all","Simulated","all","U > 0.2 and PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"400","all","Simulated","all","U > 0.2 and z-score test",20,0,0,0,0,,0,0,
+"Count model",0,500,"400","all","Simulated","all","PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"400","all","Simulated","all","Wilcoxon workflow",20,36.55,0,36.55,100,,100,7.31,0
+"Count model",0,500,"400","all","Simulated","all","Wilcoxon, BH",20,330.55,0,330.55,100,,100,63.24,4.341
+"Count model",0,500,"400","all","Simulated","all","Cepo",20,258.9,0,258.9,100,,100,,
+"Count model",20,500,"400","all","Simulated","all","U > 0.2",60,18.55,18.55,0,0,92.75,100,0,0
+"Count model",20,500,"400","all","Simulated","all","U > 0.2 and PairMax",60,17.567,17.567,0,0,87.833,100,0,0
+"Count model",20,500,"400","all","Simulated","all","U > 0.2 and z-score test",60,12.083,12.083,0,0,60.417,100,0,0
+"Count model",20,500,"400","all","Simulated","all","PairMax",60,17.867,17.833,0.033,0.181,89.167,100,0.007,0
+"Count model",20,500,"400","all","Simulated","all","Wilcoxon workflow",60,53.533,16.95,36.583,68.039,84.75,100,7.622,0
+"Count model",20,500,"400","all","Simulated","all","Wilcoxon, BH",60,337.033,20,317.033,94.062,100,100,62.917,4.46
+"Count model",20,500,"400","all","Simulated","all","COSG",60,20,16.7,3.3,16.5,83.5,100,0.688,0
+"Count model",20,500,"400","all","Simulated","all","Cepo",60,269.883,20,249.883,92.584,100,100,,
+"Count model",0,500,"750","all","Simulated","all","U > 0.2",20,0.1,0,0.1,10,,10,0.02,0
+"Count model",0,500,"750","all","Simulated","all","U > 0.2 and PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"750","all","Simulated","all","U > 0.2 and z-score test",20,0,0,0,0,,0,0,
+"Count model",0,500,"750","all","Simulated","all","PairMax",20,0,0,0,0,,0,0,
+"Count model",0,500,"750","all","Simulated","all","Wilcoxon workflow",20,65.9,0,65.9,100,,100,13.18,0
+"Count model",0,500,"750","all","Simulated","all","Wilcoxon, BH",20,342.45,0,342.45,100,,100,66.84,2.409
+"Count model",0,500,"750","all","Simulated","all","Cepo",20,289,0,289,100,,100,,
+"Count model",20,500,"750","all","Simulated","all","U > 0.2",60,18.883,18.55,0.333,1.682,92.75,100,0.069,0
+"Count model",20,500,"750","all","Simulated","all","U > 0.2 and PairMax",60,17.85,17.833,0.017,0.083,89.167,100,0.003,0
+"Count model",20,500,"750","all","Simulated","all","U > 0.2 and z-score test",60,11.267,11.267,0,0,56.333,100,0,0
+"Count model",20,500,"750","all","Simulated","all","PairMax",60,18.133,18.083,0.05,0.242,90.417,100,0.01,0
+"Count model",20,500,"750","all","Simulated","all","Wilcoxon workflow",60,79.883,16.583,63.3,79.176,82.917,100,13.188,0
+"Count model",20,500,"750","all","Simulated","all","Wilcoxon, BH",60,348.667,20,328.667,94.261,100,100,66.75,2.371
+"Count model",20,500,"750","all","Simulated","all","COSG",60,20,9.85,10.15,50.75,49.25,100,2.115,0
+"Count model",20,500,"750","all","Simulated","all","Cepo",60,298.7,20,278.7,93.301,100,100,,
+"Splatter",0,0,"300","all","Simulated","all","U > 0.2",100,0,0,0,0,,0,,
+"Splatter",0,0,"300","all","Simulated","all","U > 0.2 and PairMax",100,0,0,0,0,,0,,
+"Splatter",0,0,"300","all","Simulated","all","U > 0.2 and z-score test",100,0,0,0,0,,0,,
+"Splatter",0,0,"300","all","Simulated","all","PairMax",100,0,0,0,0,,0,,
+"Splatter",0,0,"300","all","Simulated","all","Wilcoxon workflow",100,0.12,0,0.12,9,,9,,100
+"Splatter",0,0,"300","all","Simulated","all","Wilcoxon, BH",100,0.38,0,0.38,24,,24,,100
+"Splatter",0,0,"300","all","Simulated","all","Cepo",100,0.04,0,0.04,4,,4,,
+"Splatter",0,50,"300","all","Simulated","all","U > 0.2",100,0.25,0,0.25,22,,22,0.5,0
+"Splatter",0,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,0.25,0,0.25,22,,22,0.5,0
+"Splatter",0,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,0.25,0,0.25,22,,22,0.5,0
+"Splatter",0,50,"300","all","Simulated","all","PairMax",100,1.87,0,1.87,76,,76,3.74,0
+"Splatter",0,50,"300","all","Simulated","all","Wilcoxon workflow",100,4.71,0,4.71,99,,99,9.22,2.123
+"Splatter",0,50,"300","all","Simulated","all","Wilcoxon, BH",100,12.65,0,12.65,100,,100,17.28,31.7
+"Splatter",0,500,"300","all","Simulated","all","U > 0.2",100,1.84,0,1.84,78,,78,0.368,0
+"Splatter",0,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,1.84,0,1.84,78,,78,0.368,0
+"Splatter",0,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,1.84,0,1.84,78,,78,0.368,0
+"Splatter",0,500,"300","all","Simulated","all","PairMax",100,29.48,0,29.48,100,,100,5.896,0
+"Splatter",0,500,"300","all","Simulated","all","Wilcoxon workflow",100,44.13,0,44.13,100,,100,8.792,0.385
+"Splatter",0,500,"300","all","Simulated","all","Wilcoxon, BH",100,167.33,0,167.33,100,,100,20.624,38.373
+"Splatter",0,500,"300","all","Simulated","all","Cepo",100,170.18,0,170.18,100,,100,,
+"Splatter",5,50,"300","all","Simulated","all","U > 0.2",100,4.78,4.6,0.18,3.25,92,100,0.4,0
+"Splatter",5,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,4.78,4.6,0.18,3.25,92,100,0.4,0
+"Splatter",5,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,4.78,4.6,0.18,3.25,92,100,0.4,0
+"Splatter",5,50,"300","all","Simulated","all","PairMax",100,7.31,4.97,2.34,28.931,99.4,100,5.2,0
+"Splatter",5,50,"300","all","Simulated","all","Wilcoxon workflow",100,9.32,4.96,4.36,43.618,99.2,100,9.467,1.073
+"Splatter",5,50,"300","all","Simulated","all","Wilcoxon, BH",100,28.59,5,23.59,74.141,100,100,18.311,53.69
+"Splatter",5,50,"300","all","Simulated","all","COSG",100,5,4.87,0.13,2.6,97.4,100,0.289,0
+"Splatter",5,500,"300","all","Simulated","all","U > 0.2",100,6.43,4.52,1.91,26.893,90.4,100,0.386,0
+"Splatter",5,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,6.43,4.52,1.91,26.893,90.4,100,0.386,0
+"Splatter",5,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,6.43,4.52,1.91,26.893,90.4,100,0.386,0
+"Splatter",5,500,"300","all","Simulated","all","PairMax",100,36.66,4.99,31.67,85.805,99.8,100,6.398,0
+"Splatter",5,500,"300","all","Simulated","all","Wilcoxon workflow",100,49.24,4.96,44.28,89.501,99.2,100,8.911,0.345
+"Splatter",5,500,"300","all","Simulated","all","Wilcoxon, BH",100,187.8,5,182.8,97.06,100,100,21.269,41.278
+"Splatter",5,500,"300","all","Simulated","all","COSG",100,5,4.59,0.41,8.2,91.8,100,0.083,0
+"Splatter",5,500,"300","all","Simulated","all","Cepo",100,175.09,5,170.09,97.11,100,100,,
+"Splatter",20,50,"300","all","Simulated","all","U > 0.2",100,17.82,17.71,0.11,0.554,88.55,100,0.367,0
+"Splatter",20,50,"300","all","Simulated","all","U > 0.2 and PairMax",100,17.82,17.71,0.11,0.554,88.55,100,0.367,0
+"Splatter",20,50,"300","all","Simulated","all","U > 0.2 and z-score test",100,17.82,17.71,0.11,0.554,88.55,100,0.367,0
+"Splatter",20,50,"300","all","Simulated","all","PairMax",100,21.54,19.99,1.55,6.806,99.95,100,5.167,0
+"Splatter",20,50,"300","all","Simulated","all","Wilcoxon workflow",100,22.37,19.68,2.69,11.586,98.4,100,8.567,0.536
+"Splatter",20,50,"300","all","Simulated","all","Wilcoxon, BH",100,46.54,20,26.54,44.183,100,100,17.967,45.445
+"Splatter",20,50,"300","all","Simulated","all","COSG",100,20,19.72,0.28,1.4,98.6,100,0.933,0
+"Splatter",20,500,"300","all","Simulated","all","U > 0.2",100,19.28,17.48,1.8,8.843,87.4,100,0.375,0
+"Splatter",20,500,"300","all","Simulated","all","U > 0.2 and PairMax",100,19.28,17.48,1.8,8.843,87.4,100,0.375,0
+"Splatter",20,500,"300","all","Simulated","all","U > 0.2 and z-score test",100,19.03,17.35,1.68,8.299,86.75,100,0.35,0
+"Splatter",20,500,"300","all","Simulated","all","PairMax",100,52.01,19.99,32.02,60.647,99.95,100,6.671,0
+"Splatter",20,500,"300","all","Simulated","all","Wilcoxon workflow",100,61.53,19.69,41.84,66.917,98.45,100,8.694,0.179
+"Splatter",20,500,"300","all","Simulated","all","Wilcoxon, BH",100,197.89,20,177.89,88.712,100,100,20.617,39.886
+"Splatter",20,500,"300","all","Simulated","all","COSG",100,20,18.93,1.07,5.35,94.65,100,0.223,0
+"Splatter",20,500,"300","all","Simulated","all","Cepo",100,175.86,19.99,155.87,88.529,99.95,100,,
+"Splatter",0,500,"50 to 750","all","Simulated","all","U > 0.2",100,2.94,0,2.94,86,,86,0.57,3.061
+"Splatter",0,500,"50 to 750","all","Simulated","all","U > 0.2 and PairMax",100,0.29,0,0.29,22,,22,0.058,0
+"Splatter",0,500,"50 to 750","all","Simulated","all","U > 0.2 and z-score test",100,2.92,0,2.92,85,,85,0.566,3.082
+"Splatter",0,500,"50 to 750","all","Simulated","all","PairMax",100,0.47,0,0.47,30,,30,0.094,0
+"Splatter",0,500,"50 to 750","all","Simulated","all","Wilcoxon workflow",100,40.22,0,40.22,100,,100,7.31,9.125
+"Splatter",0,500,"50 to 750","all","Simulated","all","Wilcoxon, BH",100,176.99,0,176.99,100,,100,17.828,49.636
+"Splatter",20,500,"50 to 750","all","Simulated","all","U > 0.2",100,19.89,16.84,3.05,14.421,84.2,100,0.621,0.352
+"Splatter",20,500,"50 to 750","all","Simulated","all","U > 0.2 and PairMax",100,15.4,14.33,1.07,6.565,71.65,100,0.223,0
+"Splatter",20,500,"50 to 750","all","Simulated","all","U > 0.2 and z-score test",100,17.8,15.93,1.87,10.029,79.65,100,0.388,0.056
+"Splatter",20,500,"50 to 750","all","Simulated","all","PairMax",100,16.91,14.68,2.23,12.143,73.4,100,0.465,0
+"Splatter",20,500,"50 to 750","all","Simulated","all","Wilcoxon workflow",100,57.5,19.44,38.06,63.836,97.2,100,7.108,6.852
+"Splatter",20,500,"50 to 750","all","Simulated","all","Wilcoxon, BH",100,199.7,19.89,179.81,88.534,99.45,100,17.783,47.296
+"Splatter",20,500,"50 to 750","all","Simulated","all","COSG",100,20,17.09,2.91,14.55,85.45,100,0.585,0.5
+"Splatter",20,500,"50 to 750","all","Simulated","all","Cepo",100,112.73,15.29,97.44,80.276,76.45,100,,
+"Splatter",0,500,"50","all","Simulated","all","U > 0.2",20,6.2,0,6.2,100,,100,1.15,7.258
+"Splatter",0,500,"50","all","Simulated","all","U > 0.2 and PairMax",20,0.7,0,0.7,45,,45,0.14,0
+"Splatter",0,500,"50","all","Simulated","all","U > 0.2 and z-score test",20,6.15,0,6.15,100,,100,1.14,7.317
+"Splatter",0,500,"50","all","Simulated","all","PairMax",20,0.9,0,0.9,50,,50,0.18,0
+"Splatter",0,500,"50","all","Simulated","all","Wilcoxon workflow",20,24.75,0,24.75,100,,100,3.1,37.374
+"Splatter",0,500,"50","all","Simulated","all","Wilcoxon, BH",20,107.25,0,107.25,100,,100,9.78,54.406
+"Splatter",20,500,"50","all","Simulated","all","U > 0.2",20,22.85,17.1,5.75,24.791,85.5,100,1.125,1.532
+"Splatter",20,500,"50","all","Simulated","all","U > 0.2 and PairMax",20,17.25,15.2,2.05,11.678,76,100,0.427,0
+"Splatter",20,500,"50","all","Simulated","all","U > 0.2 and z-score test",20,16.9,14.65,2.25,13.074,73.25,100,0.458,0.296
+"Splatter",20,500,"50","all","Simulated","all","PairMax",20,18.65,15.7,2.95,15.204,78.5,100,0.615,0
+"Splatter",20,500,"50","all","Simulated","all","Wilcoxon workflow",20,42.7,18.5,24.2,55.799,92.5,100,3.156,21.194
+"Splatter",20,500,"50","all","Simulated","all","Wilcoxon, BH",20,120.85,19.5,101.35,83.15,97.5,100,9.094,47.745
+"Splatter",20,500,"50","all","Simulated","all","COSG",20,20,16.65,3.35,16.75,83.25,100,0.688,0.25
+"Splatter",20,500,"50","all","Simulated","all","Cepo",20,15.25,5.1,10.15,66.853,25.5,100,,
+"Splatter",0,500,"100","all","Simulated","all","U > 0.2",20,3.75,0,3.75,95,,95,0.75,0
+"Splatter",0,500,"100","all","Simulated","all","U > 0.2 and PairMax",20,0.4,0,0.4,35,,35,0.08,0
+"Splatter",0,500,"100","all","Simulated","all","U > 0.2 and z-score test",20,3.7,0,3.7,90,,90,0.74,0
+"Splatter",0,500,"100","all","Simulated","all","PairMax",20,0.45,0,0.45,35,,35,0.09,0
+"Splatter",0,500,"100","all","Simulated","all","Wilcoxon workflow",20,29.65,0,29.65,100,,100,5.4,8.938
+"Splatter",0,500,"100","all","Simulated","all","Wilcoxon, BH",20,143.55,0,143.55,100,,100,14.37,49.948
+"Splatter",20,500,"100","all","Simulated","all","U > 0.2",20,20.65,16.85,3.8,17.91,84.25,100,0.792,0
+"Splatter",20,500,"100","all","Simulated","all","U > 0.2 and PairMax",20,13.9,12.8,1.1,7.622,64,100,0.229,0
+"Splatter",20,500,"100","all","Simulated","all","U > 0.2 and z-score test",20,17.95,15.75,2.2,11.351,78.75,100,0.458,0
+"Splatter",20,500,"100","all","Simulated","all","PairMax",20,14.45,12.9,1.55,10.194,64.5,100,0.323,0
+"Splatter",20,500,"100","all","Simulated","all","Wilcoxon workflow",20,46.5,19.5,27,56.787,97.5,100,5,6.452
+"Splatter",20,500,"100","all","Simulated","all","Wilcoxon, BH",20,160.4,19.95,140.45,86.895,99.75,100,14.302,44.763
+"Splatter",20,500,"100","all","Simulated","all","COSG",20,20,17.8,2.2,11,89,100,0.458,0
+"Splatter",20,500,"100","all","Simulated","all","Cepo",20,47.55,12.8,34.75,72.418,64,100,,
+"Splatter",0,500,"200","all","Simulated","all","U > 0.2",20,2.45,0,2.45,100,,100,0.49,0
+"Splatter",0,500,"200","all","Simulated","all","U > 0.2 and PairMax",20,0.15,0,0.15,10,,10,0.03,0
+"Splatter",0,500,"200","all","Simulated","all","U > 0.2 and z-score test",20,2.45,0,2.45,100,,100,0.49,0
+"Splatter",0,500,"200","all","Simulated","all","PairMax",20,0.15,0,0.15,10,,10,0.03,0
+"Splatter",0,500,"200","all","Simulated","all","Wilcoxon workflow",20,45.05,0,45.05,100,,100,8.57,4.883
+"Splatter",0,500,"200","all","Simulated","all","Wilcoxon, BH",20,193.65,0,193.65,100,,100,20.02,48.309
+"Splatter",20,500,"200","all","Simulated","all","U > 0.2",20,18.75,16.55,2.2,11.308,82.75,100,0.458,0
+"Splatter",20,500,"200","all","Simulated","all","U > 0.2 and PairMax",20,14.75,14.05,0.7,4.525,70.25,100,0.146,0
+"Splatter",20,500,"200","all","Simulated","all","U > 0.2 and z-score test",20,18,16.05,1.95,10.227,80.25,100,0.406,0
+"Splatter",20,500,"200","all","Simulated","all","PairMax",20,15.75,14.25,1.5,8.614,71.25,100,0.312,0
+"Splatter",20,500,"200","all","Simulated","all","Wilcoxon workflow",20,57.2,19.55,37.65,64.1,97.75,100,7.365,4.021
+"Splatter",20,500,"200","all","Simulated","all","Wilcoxon, BH",20,195.6,20,175.6,89.002,100,100,19.031,43.073
+"Splatter",20,500,"200","all","Simulated","all","COSG",20,20,18,2,10,90,100,0.417,0
+"Splatter",20,500,"200","all","Simulated","all","Cepo",20,111.7,18.55,93.15,83.09,92.75,100,,
+"Splatter",0,500,"400","all","Simulated","all","U > 0.2",20,1.2,0,1.2,80,,80,0.24,0
+"Splatter",0,500,"400","all","Simulated","all","U > 0.2 and PairMax",20,0.05,0,0.05,5,,5,0.01,0
+"Splatter",0,500,"400","all","Simulated","all","U > 0.2 and z-score test",20,1.2,0,1.2,80,,80,0.24,0
+"Splatter",0,500,"400","all","Simulated","all","PairMax",20,0.25,0,0.25,20,,20,0.05,0
+"Splatter",0,500,"400","all","Simulated","all","Wilcoxon workflow",20,52.3,0,52.3,100,,100,9.79,6.405
+"Splatter",0,500,"400","all","Simulated","all","Wilcoxon, BH",20,235.1,0,235.1,100,,100,23.03,51.021
+"Splatter",20,500,"400","all","Simulated","all","U > 0.2",20,18.8,16.85,1.95,9.776,84.25,100,0.406,0
+"Splatter",20,500,"400","all","Simulated","all","U > 0.2 and PairMax",20,15.5,14.95,0.55,3.229,74.75,100,0.115,0
+"Splatter",20,500,"400","all","Simulated","all","U > 0.2 and z-score test",20,18.45,16.7,1.75,8.846,83.5,100,0.365,0
+"Splatter",20,500,"400","all","Simulated","all","PairMax",20,17.6,15.45,2.15,10.917,77.25,100,0.448,0
+"Splatter",20,500,"400","all","Simulated","all","Wilcoxon workflow",20,67,19.7,47.3,69.944,98.5,100,9.062,5.672
+"Splatter",20,500,"400","all","Simulated","all","Wilcoxon, BH",20,229.05,20,209.05,91.059,100,100,22.865,43.353
+"Splatter",20,500,"400","all","Simulated","all","COSG",20,20,18.6,1.4,7,93,100,0.292,0
+"Splatter",20,500,"400","all","Simulated","all","Cepo",20,170.9,20,150.9,88.232,100,100,,
+"Splatter",0,500,"750","all","Simulated","all","U > 0.2",20,1.1,0,1.1,55,,55,0.22,0
+"Splatter",0,500,"750","all","Simulated","all","U > 0.2 and PairMax",20,0.15,0,0.15,15,,15,0.03,0
+"Splatter",0,500,"750","all","Simulated","all","U > 0.2 and z-score test",20,1.1,0,1.1,55,,55,0.22,0
+"Splatter",0,500,"750","all","Simulated","all","PairMax",20,0.6,0,0.6,35,,35,0.12,0
+"Splatter",0,500,"750","all","Simulated","all","Wilcoxon workflow",20,49.35,0,49.35,100,,100,9.69,1.824
+"Splatter",0,500,"750","all","Simulated","all","Wilcoxon, BH",20,205.4,0,205.4,100,,100,21.94,46.592
+"Splatter",20,500,"750","all","Simulated","all","U > 0.2",20,18.4,16.85,1.55,8.318,84.25,100,0.323,0
+"Splatter",20,500,"750","all","Simulated","all","U > 0.2 and PairMax",20,15.6,14.65,0.95,5.769,73.25,100,0.198,0
+"Splatter",20,500,"750","all","Simulated","all","U > 0.2 and z-score test",20,17.7,16.5,1.2,6.647,82.5,100,0.25,0
+"Splatter",20,500,"750","all","Simulated","all","PairMax",20,18.1,15.1,3,15.788,75.5,100,0.625,0
+"Splatter",20,500,"750","all","Simulated","all","Wilcoxon workflow",20,74.1,19.95,54.15,72.55,99.75,100,10.958,2.092
+"Splatter",20,500,"750","all","Simulated","all","Wilcoxon, BH",20,292.6,20,272.6,92.564,100,100,23.625,54.409
+"Splatter",20,500,"750","all","Simulated","all","COSG",20,20,14.4,5.6,28,72,100,1.073,2.25
+"Splatter",20,500,"750","all","Simulated","all","Cepo",20,218.25,20,198.25,90.786,100,100,,
+"Splatter",0,500,"300","half","Simulated","all","U > 0.2",100,1.43,0,1.43,73,,73,0.286,0
+"Splatter",0,500,"300","half","Simulated","all","U > 0.2 and PairMax",100,1.43,0,1.43,73,,73,0.286,0
+"Splatter",0,500,"300","half","Simulated","all","U > 0.2 and z-score test",100,1.43,0,1.43,73,,73,0.286,0
+"Splatter",0,500,"300","half","Simulated","all","PairMax",100,30.88,0,30.88,100,,100,6.176,0
+"Splatter",0,500,"300","half","Simulated","all","Wilcoxon workflow",100,43.9,0,43.9,100,,100,8.746,0.387
+"Splatter",0,500,"300","half","Simulated","all","Wilcoxon, BH",100,144.94,0,144.94,100,,100,19.868,31.461
+"Splatter",20,500,"300","half","Simulated","all","U > 0.2",100,18.33,17.1,1.23,6.393,85.5,100,0.256,0
+"Splatter",20,500,"300","half","Simulated","all","U > 0.2 and PairMax",100,18.33,17.1,1.23,6.393,85.5,100,0.256,0
+"Splatter",20,500,"300","half","Simulated","all","U > 0.2 and z-score test",100,18.19,17.04,1.15,6.022,85.2,100,0.24,0
+"Splatter",20,500,"300","half","Simulated","all","PairMax",100,52.85,20,32.85,61.45,100,100,6.844,0
+"Splatter",20,500,"300","half","Simulated","all","Wilcoxon workflow",100,61.55,19.69,41.86,67.102,98.45,100,8.69,0.244
+"Splatter",20,500,"300","half","Simulated","all","Wilcoxon, BH",100,171,20,151,87.575,100,100,20.019,32.111
+"Splatter",20,500,"300","half","Simulated","all","COSG",100,20,18.99,1.01,5.05,94.95,100,0.21,0
+"Splatter",20,500,"300","half","Simulated","all","Cepo",100,134.83,19.76,115.07,85.189,98.8,100,,
+"Splatter",0,500,"300","quarter","Simulated","all","U > 0.2",100,0.89,0,0.89,56,,56,0.178,0
+"Splatter",0,500,"300","quarter","Simulated","all","U > 0.2 and PairMax",100,0.89,0,0.89,56,,56,0.178,0
+"Splatter",0,500,"300","quarter","Simulated","all","U > 0.2 and z-score test",100,0.89,0,0.89,56,,56,0.178,0
+"Splatter",0,500,"300","quarter","Simulated","all","PairMax",100,25.47,0,25.47,100,,100,5.094,0
+"Splatter",0,500,"300","quarter","Simulated","all","Wilcoxon workflow",100,41.41,0,41.41,100,,100,8.224,0.7
+"Splatter",0,500,"300","quarter","Simulated","all","Wilcoxon, BH",100,122.79,0,122.79,100,,100,18.286,25.54
+"Splatter",20,500,"300","quarter","Simulated","all","U > 0.2",100,16.61,15.88,0.73,4.216,79.4,100,0.152,0
+"Splatter",20,500,"300","quarter","Simulated","all","U > 0.2 and PairMax",100,16.61,15.88,0.73,4.216,79.4,100,0.152,0
+"Splatter",20,500,"300","quarter","Simulated","all","U > 0.2 and z-score test",100,16.6,15.87,0.73,4.216,79.35,100,0.152,0
+"Splatter",20,500,"300","quarter","Simulated","all","PairMax",100,47.85,20,27.85,57.523,100,100,5.802,0
+"Splatter",20,500,"300","quarter","Simulated","all","Wilcoxon workflow",100,59.39,19.74,39.65,65.933,98.7,100,8.227,0.269
+"Splatter",20,500,"300","quarter","Simulated","all","Wilcoxon, BH",100,147.54,20,127.54,85.897,100,100,18.477,26.332
+"Splatter",20,500,"300","quarter","Simulated","all","COSG",100,20,19.08,0.92,4.6,95.4,100,0.192,0
+"Real cell types, set N",,,,,"Simulated","all","U > 0.2",25,157.48,139.88,17.6,10.654,89.222,100,,
+"Real cell types, set N",,,,,"Simulated","all","U > 0.2 and PairMax",25,157.48,139.88,17.6,10.654,89.222,100,,
+"Real cell types, set N",,,,,"Simulated","all","U > 0.2 and z-score test",25,55.2,55.08,0.12,0.187,38.274,100,,
+"Real cell types, set N",,,,,"Simulated","all","Wilcoxon workflow",25,782.96,128,654.96,84.043,81.565,100,,
+"Real cell types, set N",,,,,"Simulated","all","COSG",25,157.48,109.4,48.08,30.888,69.271,100,,
+"Real cell types, set N",,,,,"Simulated","all","Cepo",25,2298.4,151.72,2146.68,93.6,95.842,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","U > 0.2",41,94.317,61.878,32.439,15.881,40.016,60.976,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","U > 0.2 and PairMax",41,94.317,61.878,32.439,15.881,40.016,60.976,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","U > 0.2 and z-score test",41,2.585,2.585,0,0,2.984,21.951,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","Wilcoxon workflow",41,279.317,53.488,225.829,72.826,55.438,92.683,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","COSG",41,94.317,66.707,27.61,18.203,40.094,60.976,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","all","Cepo",41,2022.098,165.585,1856.512,92.327,97.284,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","share a cell type","U > 0.2",32,103.625,63.25,40.375,18.507,33.871,50,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","share a cell type","U > 0.2 and PairMax",32,103.625,63.25,40.375,18.507,33.871,50,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","share a cell type","U > 0.2 and z-score test",32,0,0,0,0,0,0,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","share a cell type","Wilcoxon workflow",32,244.25,51.312,192.938,69.469,51.548,90.625,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","share a cell type","COSG",32,103.625,73.812,29.812,14.675,38.184,50,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2",9,61.222,57,4.222,6.545,61.866,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2 and PairMax",9,61.222,57,4.222,6.545,61.866,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2 and z-score test",9,11.778,11.778,0,0,13.592,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","do not share a cell type","Wilcoxon workflow",9,404,61.222,342.778,84.763,69.272,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 1","do not share a cell type","COSG",9,61.222,41.444,19.778,30.746,46.885,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","U > 0.2",48,55.417,37.958,17.458,14.824,29.564,52.083,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","U > 0.2 and PairMax",48,55.417,37.958,17.458,14.824,29.564,52.083,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","U > 0.2 and z-score test",48,0.979,0.979,0,0,0.744,10.417,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","Wilcoxon workflow",48,249.854,49.854,200,74.861,54.33,93.75,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","COSG",48,55.417,40.562,14.854,13.678,29.538,52.083,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","all","Cepo",48,1906.562,168.958,1737.604,92.011,97.409,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","share a cell type","U > 0.2",43,54.884,35.651,19.233,16.145,27.895,46.512,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","share a cell type","U > 0.2 and PairMax",43,54.884,35.651,19.233,16.145,27.895,46.512,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","share a cell type","U > 0.2 and z-score test",43,0,0,0,0,0,0,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","share a cell type","Wilcoxon workflow",43,232.419,47.721,184.698,73.94,54.622,93.023,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","share a cell type","COSG",43,54.884,40.628,14.256,11.473,29.439,46.512,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2",5,60,57.8,2.2,3.462,43.916,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2 and PairMax",5,60,57.8,2.2,3.462,43.916,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2 and z-score test",5,9.4,9.4,0,0,7.141,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","do not share a cell type","Wilcoxon workflow",5,399.8,68.2,331.6,82.782,51.823,100,,
+"Real cell types, set N",,,,,"Seurat, resolution 2","do not share a cell type","COSG",5,60,40,20,32.644,30.389,100,,
+"Real cell types, set S5",,,,,"Simulated","all","U > 0.2",25,83.76,75.4,8.36,13.413,86.906,100,,
+"Real cell types, set S5",,,,,"Simulated","all","U > 0.2 and PairMax",25,83.76,75.4,8.36,13.413,86.906,100,,
+"Real cell types, set S5",,,,,"Simulated","all","U > 0.2 and z-score test",25,36.56,36.32,0.24,0.824,47.86,100,,
+"Real cell types, set S5",,,,,"Simulated","all","Wilcoxon workflow",25,466.96,74,392.96,86.244,88.112,100,,
+"Real cell types, set S5",,,,,"Simulated","all","COSG",25,83.76,65.44,18.32,27.604,72.252,100,,
+"Real cell types, set S5",,,,,"Simulated","all","Cepo",25,1812.8,82.92,1729.88,95.753,96.444,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","U > 0.2",30,62.533,54.8,7.733,18.46,59.869,83.333,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","U > 0.2 and PairMax",30,62.533,54.8,7.733,18.46,59.869,83.333,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","U > 0.2 and z-score test",30,24.533,24.467,0.067,0.262,30.956,66.667,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","Wilcoxon workflow",30,365.1,60.8,304.3,84.436,71.957,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","COSG",30,62.533,49.5,13.033,21.4,53.018,83.333,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","all","Cepo",30,1627.5,78.867,1548.633,95.424,97.5,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","share a cell type","U > 0.2",10,15.6,4.1,11.5,34.921,7.112,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","share a cell type","U > 0.2 and PairMax",10,15.6,4.1,11.5,34.921,7.112,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","share a cell type","U > 0.2 and z-score test",10,0,0,0,0,0,0,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","share a cell type","Wilcoxon workflow",10,151.1,24.8,126.3,81.526,43.134,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","share a cell type","COSG",10,15.6,11.7,3.9,9.366,20.296,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2",20,86,80.15,5.85,10.23,86.248,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2 and PairMax",20,86,80.15,5.85,10.23,86.248,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","do not share a cell type","U > 0.2 and z-score test",20,36.8,36.7,0.1,0.394,46.433,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","do not share a cell type","Wilcoxon workflow",20,472.1,78.8,393.3,85.891,86.369,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 1","do not share a cell type","COSG",20,86,68.4,17.6,27.417,69.379,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","U > 0.2",45,11.422,8.2,3.222,16.27,14.352,55.556,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","U > 0.2 and PairMax",45,11.422,8.2,3.222,16.27,14.352,55.556,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","U > 0.2 and z-score test",45,1.289,1.267,0.022,0.185,3.519,11.111,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","Wilcoxon workflow",45,229.111,52.156,176.956,77.293,58.296,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","COSG",45,11.422,9.444,1.978,7.484,14.801,55.556,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","all","Cepo",45,1541.556,89.089,1452.467,94.822,98.704,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","share a cell type","U > 0.2",40,8.9,5.65,3.25,17.157,6.216,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","share a cell type","U > 0.2 and PairMax",40,8.9,5.65,3.25,17.157,6.216,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","share a cell type","U > 0.2 and z-score test",40,0,0,0,0,0,0,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","share a cell type","Wilcoxon workflow",40,221.025,55.05,165.975,75.693,55.513,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","share a cell type","COSG",40,8.9,8.3,0.6,3.34,10.193,50,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2",5,31.6,28.6,3,9.179,79.444,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2 and PairMax",5,31.6,28.6,3,9.179,79.444,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","do not share a cell type","U > 0.2 and z-score test",5,11.6,11.4,0.2,1.667,31.667,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","do not share a cell type","Wilcoxon workflow",5,293.8,29,264.8,90.097,80.556,100,,
+"Real cell types, set S5",,,,,"Seurat, resolution 2","do not share a cell type","COSG",5,31.6,18.6,13,40.635,51.667,100,,
+"One population",,,,,"Seurat, resolution 1","all","U > 0.2",165,0.697,0,0.697,26.061,,26.061,,
+"One population",,,,,"Seurat, resolution 1","all","U > 0.2 and PairMax",165,0.242,0,0.242,17.576,,17.576,,
+"One population",,,,,"Seurat, resolution 1","all","U > 0.2 and z-score test",165,0.43,0,0.43,26.061,,26.061,,
+"One population",,,,,"Seurat, resolution 1","all","Wilcoxon workflow",165,5.988,0,5.988,98.788,,98.788,,
+"One population",,,,,"Seurat, resolution 1","all","Cepo",162,3.716,0,3.716,60.494,,60.494,,
+"One population",,,,,"Seurat, resolution 2","all","U > 0.2",431,1.169,0,1.169,54.06,,54.06,,
+"One population",,,,,"Seurat, resolution 2","all","U > 0.2 and PairMax",431,0.111,0,0.111,10.673,,10.673,,
+"One population",,,,,"Seurat, resolution 2","all","U > 0.2 and z-score test",431,0.52,0,0.52,38.979,,38.979,,
+"One population",,,,,"Seurat, resolution 2","all","Wilcoxon workflow",431,8.325,0,8.325,99.304,,99.304,,
+"One population",,,,,"Seurat, resolution 2","all","Cepo",422,0.536,0,0.536,18.483,,18.483,,

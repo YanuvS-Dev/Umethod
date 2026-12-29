@@ -1,0 +1,28 @@
+"Simulation","Labels","Test","p_values","Below_0.05_pct"
+"Five cell types","Simulated","z-score test",88180,0
+"Five cell types","Simulated","PairMax",88180,0.212
+"Five cell types","Simulated","Wilcoxon test",88180,5.358
+"Five cell types","Seurat, resolution 1","z-score test",89096,0
+"Five cell types","Seurat, resolution 1","PairMax",89096,0.22
+"Five cell types","Seurat, resolution 1","Wilcoxon test",89096,5.51
+"Five cell types","Seurat, resolution 2","z-score test",111112,0.524
+"Five cell types","Seurat, resolution 2","PairMax",111112,0.406
+"Five cell types","Seurat, resolution 2","Wilcoxon test",111112,5.734
+"Real cell types, set N","Simulated","z-score test",14480,0.007
+"Real cell types, set N","Simulated","PairMax",14480,0.338
+"Real cell types, set N","Simulated","Wilcoxon test",14480,5.912
+"Real cell types, set N","Seurat, resolution 1","z-score test",23785,0
+"Real cell types, set N","Seurat, resolution 1","PairMax",23785,0.425
+"Real cell types, set N","Seurat, resolution 1","Wilcoxon test",23785,32.134
+"Real cell types, set N","Seurat, resolution 2","z-score test",27770,0
+"Real cell types, set N","Seurat, resolution 2","PairMax",27770,0.263
+"Real cell types, set N","Seurat, resolution 2","Wilcoxon test",27770,32.964
+"Real cell types, set S5","Simulated","z-score test",24620,0.037
+"Real cell types, set S5","Simulated","PairMax",24620,0.585
+"Real cell types, set S5","Simulated","Wilcoxon test",24620,5.536
+"Real cell types, set S5","Seurat, resolution 1","z-score test",29587,0.024
+"Real cell types, set S5","Seurat, resolution 1","PairMax",29587,1.649
+"Real cell types, set S5","Seurat, resolution 1","Wilcoxon test",29587,14.337
+"Real cell types, set S5","Seurat, resolution 2","z-score test",44316,0
+"Real cell types, set S5","Seurat, resolution 2","PairMax",44316,0.187
+"Real cell types, set S5","Seurat, resolution 2","Wilcoxon test",44316,27.164

@@ -13,11 +13,12 @@
 #' @param threshold The expression cutoff above which a gene is considered expressed in a cell. Default is 0.
 #' @param P_in.thersh Minimum probability of gene expression within a cluster for inclusion. Default is 0.
 #' @param P_out.thersh Maximum probability of gene expression in other clusters for filtering. Default is 1.
-#' @param varfeatures A vector of genes to include in the analysis. If NULL, all genes in the selected assay are used.
+#' @param varfeatures A vector of genes to include in the analysis, in any order. Genes that are not in the object are ignored. If NULL, all genes in the selected assay are used.
 #' @param omitCluster A vector of cluster names to exclude, useful for omitting small or mixed clusters.
 #' @param method P-value adjustment method. Set to "none" for raw p-values. Default is "none".
-#' @param Uscore Minimum U-score threshold for `gene_set`. Default is 0.
+#' @param Uscore Minimum U-score threshold for `gene_set`. Default is 0, for a first look at all clusters. For selecting markers use 0.2.
 #' @param n Number of genes per cluster to include in `gene_set`. Default is 3.
+#' @param test Test used for the p-values. "z-score" compares the U-score of a gene to all other genes in the cluster. "PairMax" is a one-sided proportion test of the cluster against each other cluster, the highest p-value is used. Default is "z-score".
 #'
 #' @return A list with:
 #'   - gene_list_long: long-form marker table (data.frame)
@@ -34,7 +35,8 @@ FindUniqueMarkers <- function(obj,
                               omitCluster = NULL,
                               method = "none",
                               Uscore = 0,
-                              n = 3) {
+                              n = 3,
+                              test = "z-score") {
 
   expr_matrix <- if (class(obj[[assay]])[1] == "Assay5") {
     obj@assays[[assay]]@layers$counts
@@ -62,10 +64,17 @@ FindUniqueMarkers <- function(obj,
     )
   }
 
+  if (!(test %in% c("z-score", "PairMax"))) {
+    stop(
+      "'test' must be 'z-score' or 'PairMax'.",
+      call. = FALSE
+    )
+  }
+
   if (is.null(varfeatures)) {
     varfeatureschoose <- rownames(obj)
   } else {
-    varfeatureschoose <- varfeatures
+    varfeatureschoose <- rownames(obj)[rownames(obj) %in% varfeatures]
   }
 
   binary_matrix <- expr_matrix[row.names(obj) %in% varfeatureschoose, ] > threshold
@@ -101,7 +110,23 @@ FindUniqueMarkers <- function(obj,
     (x - mean(x, na.rm = TRUE)) / sd(x, na.rm = TRUE)
   })
 
-  raw_pvals <- 1 - pnorm(Uscoresz)
+  if (test == "z-score") {
+    raw_pvals <- 1 - pnorm(Uscoresz)
+  } else {
+    raw_pvals <- sapply(ind_column, function(k) {
+
+      pair_pvals <- sapply(setdiff(ind_column, k), function(j) {
+        pool <- (Pin[, k] * group_sizes[k] + Pin[, j] * group_sizes[j]) / (group_sizes[k] + group_sizes[j])
+        se <- sqrt(pool * (1 - pool) * (1 / group_sizes[k] + 1 / group_sizes[j]))
+        pvals <- 1 - pnorm((Pin[, k] - Pin[, j]) / se)
+        ifelse(is.finite(pvals), pvals, 1)
+      })
+
+      apply(pair_pvals, 1, max)
+    })
+
+    colnames(raw_pvals) <- clusters[ind_column]
+  }
 
   if (method == "none") {
     pval_matrix <- raw_pvals

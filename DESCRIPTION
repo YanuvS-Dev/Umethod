@@ -1,7 +1,7 @@
 Package: Umethod
 Type: Package
 Title: Unique Marker Detection in Single-Cell Seurat Objects After Clustering
-Version: 0.9.1
+Version: 1.1.0
 Authors@R: 
     person("Yaniv", "Stein", email = "yanuv.stein@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-0331-772X"))
@@ -19,7 +19,9 @@ Imports:
 Suggests:
     ggplot2,
     cowplot,
-    arrow
+    arrow,
+    testthat (>= 3.1.5)
+Config/testthat/edition: 3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3

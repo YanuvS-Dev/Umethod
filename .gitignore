@@ -1,2 +1,14 @@
 .Rproj.user
 Umethod/
+.Rhistory
+
+# Made when the tutorial is built
+*.knit.md
+*_files/
+
+# Data, simulated datasets and figures
+analysis_pipeline/my_paths.R
+analysis_pipeline/data/
+analysis_pipeline/output_figures/
+simulations/my_paths.R
+simulations/raw/

@@ -1,0 +1,21 @@
+"Genes_that_differ_pct","Largest_detection_difference","Kind","Genes","U_above_0.2_pct","Wilcoxon_pct"
+5,0.5,"Detection only",190,57.895,97.368
+5,0.5,"Magnitude only",190,0,7.895
+5,0.5,"Both, same direction",190,55.263,98.947
+5,0.5,"Both, opposite directions",190,56.842,85.263
+5,0.5,"Detection in two clusters",380,0,89.737
+15,0.7,"Detection only",590,72.542,99.492
+15,0.7,"Magnitude only",590,0,6.102
+15,0.7,"Both, same direction",590,73.051,100
+15,0.7,"Both, opposite directions",590,73.898,88.983
+15,0.7,"Detection in two clusters",1180,0,96.78
+30,0.5,"Detection only",1181,57.578,97.206
+30,0.5,"Magnitude only",1181,0,9.314
+30,0.5,"Both, same direction",1181,55.207,100
+30,0.5,"Both, opposite directions",1181,57.324,86.367
+30,0.5,"Detection in two clusters",2362,0,93.226
+45,0.5,"Detection only",1780,56.966,96.685
+45,0.5,"Magnitude only",1780,0,8.258
+45,0.5,"Both, same direction",1780,55.169,99.944
+45,0.5,"Both, opposite directions",1780,56.685,85.506
+45,0.5,"Detection in two clusters",3560,0,94.438

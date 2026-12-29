@@ -1,0 +1,133 @@
+"Simulation","UEGs_per_cluster","DEGs_per_cluster","Cells_in_cluster","Counts","Method","AUROC"
+"Count model",5,50,"300","all","U-score",1
+"Count model",5,50,"300","all","PairMax p-value",1
+"Count model",5,50,"300","all","Wilcoxon p-value",1
+"Count model",5,50,"300","all","Wilcoxon log2 fold change",0.962
+"Count model",5,50,"300","all","COSG",1
+"Count model",5,50,"300","all","Cepo",0.983
+"Count model",5,500,"300","all","U-score",1
+"Count model",5,500,"300","all","PairMax p-value",1
+"Count model",5,500,"300","all","Wilcoxon p-value",0.997
+"Count model",5,500,"300","all","Wilcoxon log2 fold change",0.963
+"Count model",5,500,"300","all","COSG",0.999
+"Count model",5,500,"300","all","Cepo",0.965
+"Count model",20,50,"300","all","U-score",1
+"Count model",20,50,"300","all","PairMax p-value",1
+"Count model",20,50,"300","all","Wilcoxon p-value",1
+"Count model",20,50,"300","all","Wilcoxon log2 fold change",0.954
+"Count model",20,50,"300","all","COSG",1
+"Count model",20,50,"300","all","Cepo",0.983
+"Count model",20,500,"300","all","U-score",1
+"Count model",20,500,"300","all","PairMax p-value",1
+"Count model",20,500,"300","all","Wilcoxon p-value",0.997
+"Count model",20,500,"300","all","Wilcoxon log2 fold change",0.966
+"Count model",20,500,"300","all","COSG",0.999
+"Count model",20,500,"300","all","Cepo",0.97
+"Count model",20,500,"50 to 750","all","U-score",1
+"Count model",20,500,"50 to 750","all","PairMax p-value",1
+"Count model",20,500,"50 to 750","all","Wilcoxon p-value",0.995
+"Count model",20,500,"50 to 750","all","Wilcoxon log2 fold change",0.939
+"Count model",20,500,"50 to 750","all","COSG",0.996
+"Count model",20,500,"50 to 750","all","Cepo",0.964
+"Count model",20,500,"50","all","U-score",0.999
+"Count model",20,500,"50","all","PairMax p-value",0.999
+"Count model",20,500,"50","all","Wilcoxon p-value",0.994
+"Count model",20,500,"50","all","Wilcoxon log2 fold change",0.889
+"Count model",20,500,"50","all","COSG",0.995
+"Count model",20,500,"50","all","Cepo",0.95
+"Count model",20,500,"100","all","U-score",1
+"Count model",20,500,"100","all","PairMax p-value",1
+"Count model",20,500,"100","all","Wilcoxon p-value",0.992
+"Count model",20,500,"100","all","Wilcoxon log2 fold change",0.912
+"Count model",20,500,"100","all","COSG",0.994
+"Count model",20,500,"100","all","Cepo",0.96
+"Count model",20,500,"200","all","U-score",1
+"Count model",20,500,"200","all","PairMax p-value",1
+"Count model",20,500,"200","all","Wilcoxon p-value",0.995
+"Count model",20,500,"200","all","Wilcoxon log2 fold change",0.946
+"Count model",20,500,"200","all","COSG",0.997
+"Count model",20,500,"200","all","Cepo",0.968
+"Count model",20,500,"400","all","U-score",1
+"Count model",20,500,"400","all","PairMax p-value",1
+"Count model",20,500,"400","all","Wilcoxon p-value",0.998
+"Count model",20,500,"400","all","Wilcoxon log2 fold change",0.978
+"Count model",20,500,"400","all","COSG",0.999
+"Count model",20,500,"400","all","Cepo",0.972
+"Count model",20,500,"750","all","U-score",1
+"Count model",20,500,"750","all","PairMax p-value",1
+"Count model",20,500,"750","all","Wilcoxon p-value",0.996
+"Count model",20,500,"750","all","Wilcoxon log2 fold change",0.972
+"Count model",20,500,"750","all","COSG",0.996
+"Count model",20,500,"750","all","Cepo",0.97
+"Splatter",5,50,"300","all","U-score",1
+"Splatter",5,50,"300","all","PairMax p-value",1
+"Splatter",5,50,"300","all","Wilcoxon p-value",1
+"Splatter",5,50,"300","all","Wilcoxon log2 fold change",0.996
+"Splatter",5,50,"300","all","COSG",1
+"Splatter",5,50,"300","all","Cepo",0.972
+"Splatter",5,500,"300","all","U-score",1
+"Splatter",5,500,"300","all","PairMax p-value",1
+"Splatter",5,500,"300","all","Wilcoxon p-value",1
+"Splatter",5,500,"300","all","Wilcoxon log2 fold change",0.996
+"Splatter",5,500,"300","all","COSG",1
+"Splatter",5,500,"300","all","Cepo",0.966
+"Splatter",20,50,"300","all","U-score",1
+"Splatter",20,50,"300","all","PairMax p-value",1
+"Splatter",20,50,"300","all","Wilcoxon p-value",1
+"Splatter",20,50,"300","all","Wilcoxon log2 fold change",0.996
+"Splatter",20,50,"300","all","COSG",1
+"Splatter",20,50,"300","all","Cepo",0.977
+"Splatter",20,500,"300","all","U-score",1
+"Splatter",20,500,"300","all","PairMax p-value",1
+"Splatter",20,500,"300","all","Wilcoxon p-value",1
+"Splatter",20,500,"300","all","Wilcoxon log2 fold change",0.996
+"Splatter",20,500,"300","all","COSG",1
+"Splatter",20,500,"300","all","Cepo",0.967
+"Splatter",20,500,"50 to 750","all","U-score",0.999
+"Splatter",20,500,"50 to 750","all","PairMax p-value",0.999
+"Splatter",20,500,"50 to 750","all","Wilcoxon p-value",0.999
+"Splatter",20,500,"50 to 750","all","Wilcoxon log2 fold change",0.989
+"Splatter",20,500,"50 to 750","all","COSG",1
+"Splatter",20,500,"50 to 750","all","Cepo",0.962
+"Splatter",20,500,"50","all","U-score",0.998
+"Splatter",20,500,"50","all","PairMax p-value",0.997
+"Splatter",20,500,"50","all","Wilcoxon p-value",0.998
+"Splatter",20,500,"50","all","Wilcoxon log2 fold change",0.972
+"Splatter",20,500,"50","all","COSG",0.999
+"Splatter",20,500,"50","all","Cepo",0.947
+"Splatter",20,500,"100","all","U-score",0.999
+"Splatter",20,500,"100","all","PairMax p-value",0.999
+"Splatter",20,500,"100","all","Wilcoxon p-value",0.999
+"Splatter",20,500,"100","all","Wilcoxon log2 fold change",0.986
+"Splatter",20,500,"100","all","COSG",1
+"Splatter",20,500,"100","all","Cepo",0.963
+"Splatter",20,500,"200","all","U-score",1
+"Splatter",20,500,"200","all","PairMax p-value",1
+"Splatter",20,500,"200","all","Wilcoxon p-value",1
+"Splatter",20,500,"200","all","Wilcoxon log2 fold change",0.991
+"Splatter",20,500,"200","all","COSG",1
+"Splatter",20,500,"200","all","Cepo",0.962
+"Splatter",20,500,"400","all","U-score",1
+"Splatter",20,500,"400","all","PairMax p-value",1
+"Splatter",20,500,"400","all","Wilcoxon p-value",1
+"Splatter",20,500,"400","all","Wilcoxon log2 fold change",0.997
+"Splatter",20,500,"400","all","COSG",1
+"Splatter",20,500,"400","all","Cepo",0.971
+"Splatter",20,500,"750","all","U-score",1
+"Splatter",20,500,"750","all","PairMax p-value",1
+"Splatter",20,500,"750","all","Wilcoxon p-value",0.999
+"Splatter",20,500,"750","all","Wilcoxon log2 fold change",0.997
+"Splatter",20,500,"750","all","COSG",0.999
+"Splatter",20,500,"750","all","Cepo",0.968
+"Splatter",20,500,"300","half","U-score",1
+"Splatter",20,500,"300","half","PairMax p-value",1
+"Splatter",20,500,"300","half","Wilcoxon p-value",1
+"Splatter",20,500,"300","half","Wilcoxon log2 fold change",0.994
+"Splatter",20,500,"300","half","COSG",1
+"Splatter",20,500,"300","half","Cepo",0.968
+"Splatter",20,500,"300","quarter","U-score",1
+"Splatter",20,500,"300","quarter","PairMax p-value",1
+"Splatter",20,500,"300","quarter","Wilcoxon p-value",1
+"Splatter",20,500,"300","quarter","Wilcoxon log2 fold change",0.993
+"Splatter",20,500,"300","quarter","COSG",1
+"Splatter",20,500,"300","quarter","Cepo",0.972

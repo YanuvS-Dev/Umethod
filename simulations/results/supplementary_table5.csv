@@ -1,0 +1,22 @@
+"Setting","Method","Selected","True_UEGs","Power_pct","False_genes","FDR_pct"
+"Count model, 20 UEGs among 500 DEGs per cluster","U > 0.2",19.07,19.05,95.25,0.02,0.103
+"Count model, 20 UEGs among 500 DEGs per cluster","U > 0.2 and PairMax",19.07,19.05,95.25,0.02,0.103
+"Count model, 20 UEGs among 500 DEGs per cluster","U > 0.2 and z-score test",12.38,12.38,61.9,0,0
+"Count model, 20 UEGs among 500 DEGs per cluster","PairMax",44.62,19.99,99.95,24.63,54.436
+"Count model, 20 UEGs among 500 DEGs per cluster","Wilcoxon workflow",41.8,16.66,83.3,25.14,59.787
+"Count model, 20 UEGs among 500 DEGs per cluster","COSG",20,17.91,89.55,2.09,10.45
+"Count model, 20 UEGs among 500 DEGs per cluster","Cepo",267.52,20,100,247.52,92.519
+"Count model, 5 UEGs among 500 DEGs per cluster","U > 0.2",4.71,4.7,94,0.01,0.167
+"Count model, 5 UEGs among 500 DEGs per cluster","U > 0.2 and PairMax",4.71,4.7,94,0.01,0.167
+"Count model, 5 UEGs among 500 DEGs per cluster","U > 0.2 and z-score test",2.94,2.94,58.8,0,0
+"Count model, 5 UEGs among 500 DEGs per cluster","PairMax",26.4,5,100,21.4,80.11
+"Count model, 5 UEGs among 500 DEGs per cluster","Wilcoxon workflow",29.7,4.07,81.4,25.63,85.866
+"Count model, 5 UEGs among 500 DEGs per cluster","COSG",5,4.18,83.6,0.82,16.4
+"Count model, 5 UEGs among 500 DEGs per cluster","Cepo",258.46,5,100,253.46,98.064
+"Splatter, 20 UEGs among 500 DEGs per cluster","U > 0.2",19.28,17.48,87.4,1.8,8.843
+"Splatter, 20 UEGs among 500 DEGs per cluster","U > 0.2 and PairMax",19.28,17.48,87.4,1.8,8.843
+"Splatter, 20 UEGs among 500 DEGs per cluster","U > 0.2 and z-score test",19.03,17.35,86.75,1.68,8.299
+"Splatter, 20 UEGs among 500 DEGs per cluster","PairMax",52.01,19.99,99.95,32.02,60.647
+"Splatter, 20 UEGs among 500 DEGs per cluster","Wilcoxon workflow",61.53,19.69,98.45,41.84,66.917
+"Splatter, 20 UEGs among 500 DEGs per cluster","COSG",20,18.93,94.65,1.07,5.35
+"Splatter, 20 UEGs among 500 DEGs per cluster","Cepo",175.86,19.99,99.95,155.87,88.529

@@ -1,0 +1,58 @@
+/* Style of all U-method pages. Font: Open Sans (SIL Open Font License, pages/fonts) */
+@font-face { font-family: "Open Sans Page"; font-weight: 400; src: url(fonts/open-sans-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Open Sans Page"; font-weight: 600; src: url(fonts/open-sans-latin-600-normal.woff2) format("woff2"); }
+
+body { font-family: "Open Sans Page", Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #333; background: #fff; }
+div.container-fluid.main-container { max-width: 1280px; padding: 92px 15px 50px 15px; }
+div.toc-content { position: static; }
+/* Text lines are shorter than the figures */
+.toc-content > p, .section > p, .section > ul, .note, p.caption { max-width: 56em; }
+
+.topbar { position: absolute; top: 0; left: 0; right: 0; background: #f5f5f5; border-bottom: 1px solid #ddd; }
+.topbar .inside { max-width: 1280px; margin: 0 auto; padding: 0 15px; display: flex; align-items: center; flex-wrap: wrap; }
+.topbar img { height: 60px; display: block; padding: 6px 0; margin-right: 26px; }
+.topbar nav a { color: #444; font-size: 14.5px; display: inline-block; padding: 20px 13px; text-decoration: none; }
+.topbar nav a:hover { background: #e7e7e7; }
+
+#header { margin-top: 22px; }
+h1.title { font-size: 32px; font-weight: 400; color: #222; margin: 0 0 16px 0; }
+h1, h2 { font-family: inherit; color: #222; }
+.section > h1 { font-size: 25px; font-weight: 400; margin: 44px 0 12px 0; padding-bottom: 5px; border-bottom: 1px solid #ddd; }
+.section > h2 { font-size: 18px; font-weight: 600; margin: 24px 0 6px 0; }
+a { color: #2a6496; }
+
+#TOC { margin-top: 32px; border: 0; border-radius: 0; }
+.tocify { border: 0; border-radius: 0; }
+.tocify-header { text-indent: 0; }
+.list-group-item { border: 0; padding: 4px 10px; font-size: 14px; color: #2a6496; background: transparent; }
+.list-group-item:hover { background: #f5f5f5; }
+.list-group-item.active, .list-group-item.active:hover, .list-group-item.active:focus { background: #eaeaea; color: #222; }
+
+pre { font-size: 13.5px; line-height: 1.45; padding: 10px 12px; background: #f8f8f8; border: 1px solid #ddd; border-radius: 0; color: #333; overflow-x: auto; }
+pre:not([class]) { background: #fff; }
+pre code { white-space: pre; }
+code { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; color: #333; background: #f3f3f3; border-radius: 0; padding: 1px 4px; font-size: 90%; }
+pre code { background: transparent; padding: 0; font-size: inherit; }
+
+img { max-width: 100%; }
+.figure { margin: 18px 0 6px 0; }
+p.caption { font-size: 14px; line-height: 1.5; color: #555; font-style: normal; margin: 6px 0 24px 0; }
+
+table { font-size: 14.5px; margin: 14px 0 24px 0; }
+.table { width: auto; }
+.table > thead > tr > th { border-bottom: 2px solid #ccc; font-weight: 600; padding: 6px 24px 6px 8px; }
+.table > tbody > tr > td { border-top: 1px solid #ddd; padding: 5px 24px 5px 8px; vertical-align: top; }
+.table > tbody > tr:nth-child(odd) { background: #fafafa; }
+
+.formula { font-size: 21px; text-align: center; margin: 22px 0; max-width: 840px; }
+.formula sub { font-size: 68%; }
+.note { margin: 18px 0; }
+
+.foot { max-width: 1280px; margin: 40px auto 0 auto; padding: 14px 15px 40px 15px; border-top: 1px solid #ddd; font-size: 13.5px; color: #666; }
+
+@media (max-width: 767px) {
+  .topbar { position: static; }
+  .topbar nav a { padding: 6px 12px 6px 0; }
+  div.container-fluid.main-container { padding-top: 0; }
+  #TOC { display: none; }
+}
