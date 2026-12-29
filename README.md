@@ -225,6 +225,8 @@ plot_grid(plotlist = panels_NAT5$plots, ncol = 4)
 
 The value of a spot is the raw average expression of the top five UEGs of the cluster. Each spot is scored independently, without smoothing, scaling or deconvolution. Only spots with counts are drawn.
 
+The maps below use the UEGs of this 10% example and the 8 micrometer bins. The maps in the paper (Figure 3) use the UEGs of the full dataset and the 2 micrometer bins. On a laptop, from reading the files to the finished picture, the 11 maps took 1.3 minutes for NAT5 (435,773 bins) and 1.9 minutes for CRC5 (541,968 bins). R used up to 9 GB of memory.
+
 <img src="images/visium_NAT5.jpg" alt="Maps of the UEGs, Normal adjacent colon (NAT5)" width="100%">
 
 **Normal adjacent colon (NAT5).** Epithelial cells, plasma cells and ADAMDEC1+ fibroblasts appear in close proximity and form a structured mucosal layer. Scale bar 500 micrometers.
