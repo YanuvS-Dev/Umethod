@@ -4,7 +4,7 @@ Umethod is an R package that finds marker genes for cell clusters in single-cell
 
 The U-method identifies **uniquely expressed genes (UEGs)**: genes that are expressed in a much higher percentage of the cells of one cluster than of any other cluster. Many methods search for markers by differences in average expression. The U-method looks at how many of the cells express the gene, so its markers are found consistently across the cells of the cluster.
 
-The package takes a clustered Seurat object and returns the top UEGs of each cluster. It works on the raw counts, so no normalization is needed. The UEGs can be used to identify the cell type of each cluster, and to map the cell types onto Visium HD tissue sections.
+The package takes a clustered Seurat object and returns the top UEGs of each cluster. It works on the raw counts, so no normalization is needed. The UEGs can be used to identify the cell type of each cluster, and for other downstream applications. We show the projection of cell types onto Visium HD tissue sections as an example of such an application.
 
 **[Tutorial](https://yanuvs-dev.github.io/Umethod/)** | **[Paper](https://doi.org/10.64898/2026.03.31.715470)**
 
