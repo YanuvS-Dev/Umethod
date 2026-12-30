@@ -1,10 +1,10 @@
 # The U-method
 
-Umethod is an R package for finding cluster-specific marker genes in single-cell RNA-seq data.
+Umethod is an R package that finds marker genes for cell clusters in single-cell RNA-seq data.
 
-A gene can be strongly enriched in one cluster and still be expressed by most cells in another. The U-method addresses this by comparing the fraction of cells expressing each gene in the target cluster with the highest fraction in any other cluster.
+The U-method identifies **uniquely expressed genes (UEGs)**: genes that are expressed in a much higher percentage of the cells of one cluster than of any other cluster. Many methods search for markers by differences in average expression. The U-method looks at how many of the cells express the gene, so its markers are found consistently across the cells of the cluster.
 
-It works directly with raw counts from Seurat objects and provides tools for marker selection, cluster interpretation and visualization of marker signatures in Visium HD data.
+The package takes a clustered Seurat object and returns the top UEGs of each cluster. It works on the raw counts, so no normalization is needed. The UEGs can be used to identify the cell type of each cluster, and to map the cell types onto Visium HD tissue sections.
 
 **[Tutorial](https://yanuvs-dev.github.io/Umethod/)** | **[Paper](https://doi.org/10.64898/2026.03.31.715470)**
 
@@ -47,9 +47,7 @@ The tutorial below explains every step.
 
 ## Tutorial
 
-The U-method identifies **uniquely expressed genes (UEGs)** within any clustering of scRNA-seq data. For each gene and each cluster, it compares the detection probability in that cluster with the highest detection probability in any other cluster. The UEGs can then be projected onto Visium HD tissue sections, by averaging the raw expression of the top UEGs of each cluster.
-
-This tutorial shows the workflow of the [paper](https://doi.org/10.64898/2026.03.31.715470) on a small example.
+This tutorial follows the workflow of our [paper](https://doi.org/10.64898/2026.03.31.715470). It finds the UEGs of the cell types in a colorectal cancer dataset, and uses them to map these cell types onto Visium HD tissue sections.
 
 ### The U-score
 
@@ -65,7 +63,7 @@ The U-score compares detection, and not expression magnitude. When differences i
 
 ### 1. Load the example
 
-The example holds 6,365 cells, a 10% subsample of the colorectal cancer dataset of [Lee et al.](https://doi.org/10.1038/s41588-020-0636-z) (tumors and matched normal mucosa), with the cell types of the paper (Figure 1F).
+The example data are a 10% subsample (6,365 cells) of the colorectal cancer dataset of [Lee et al.](https://doi.org/10.1038/s41588-020-0636-z), with cells of tumors and of matched normal mucosa. The full dataset is too large for this repository. The subsample represents all the cell types that we describe for this dataset in our paper (Figure 1F).
 
 ```r
 library(Umethod)
@@ -192,7 +190,7 @@ The p-values of the z-score test are approximate measures, and PairMax treats th
 
 ### 4. Project the UEGs onto Visium HD
 
-The colorectal sections of the paper are public data of [10x Genomics](https://www.10xgenomics.com/platforms/visium/product-family/dataset-human-crc). This example uses the 8 micrometer bins of a normal adjacent sample (NAT5) and of a tumor sample (CRC5).
+The colorectal tissue sections in our paper are public data of [10x Genomics](https://www.10xgenomics.com/platforms/visium/product-family/dataset-human-crc). This example uses the 8 micrometer bins of a normal adjacent sample (NAT5) and of a tumor sample (CRC5).
 
 ```r
 library(arrow)
@@ -225,7 +223,7 @@ plot_grid(plotlist = panels_NAT5$plots, ncol = 4)
 
 The value of a spot is the raw average expression of the top five UEGs of the cluster. Each spot is scored independently, without smoothing, scaling or deconvolution. Only spots with counts are drawn.
 
-The maps below use the UEGs of this 10% example and the 8 micrometer bins. The maps in the paper (Figure 3) use the UEGs of the full dataset and the 2 micrometer bins. On a laptop, from reading the files to the finished picture, the 11 maps took 1.3 minutes for NAT5 (435,773 bins) and 1.9 minutes for CRC5 (541,968 bins). R used up to 9 GB of memory.
+The maps below use the UEGs of this 10% example and the 8 micrometer bins. The maps in our paper (Figure 3) use the UEGs of the full dataset and the 2 micrometer bins. On a laptop, from reading the files to the finished picture, the 11 maps took 1.3 minutes for NAT5 (435,773 bins) and 1.9 minutes for CRC5 (541,968 bins). R used up to 9 GB of memory.
 
 <img src="images/visium_NAT5.jpg" alt="Maps of the UEGs, Normal adjacent colon (NAT5)" width="100%">
 
