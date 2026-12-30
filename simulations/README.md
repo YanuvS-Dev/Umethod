@@ -22,6 +22,8 @@ The parameters come from the pancreatic cancer dataset of Peng et al. (2019).
 | Five cell types | 2000 genes in five cell types of 300 cells, and 30% of the genes differ. The methods compare the simulated cell types, and then the clusters that Seurat finds in these 1500 cells (resolution 1 and 2) | 20 |
 | Real cell types | 5000 cells. The mean and the dispersion of every gene, and the proportions of the cell types, come from real cells of the Peng dataset (at least 150 cells of each type). Set N: epithelial cells, T cells, B cells, plasma cells and monocytes/macrophages. Set S5: pericytes, myCAF, iCAF, apCAF and monocytes/macrophages. The methods compare the simulated cell types, and then the clusters that Seurat finds in these 5000 cells (resolution 1 and 2) | 5 for set N, 5 for set S5 |
 
+The cells of sets N and S5 were also clustered with Seurat (resolution 1 and 2). The genes selected in a Seurat cluster were compared with the true UEGs of the cell type with the greatest overlap. A Seurat cluster can be a whole cell type or only a part of one, so the FDR and power from these clusters (in `fdr_and_power.csv`) are indicative only, and these values are not reported in the paper. The percentages of p-values below 0.05 for genes that do not differ (in `p_values_labels_and_clusters.csv`) do not have this limitation, because these genes are defined without reference to the clusters.
+
 The nine settings of the count model and of Splatter:
 
 | Setting | Cells in the five clusters | UEGs per cluster | DEGs per cluster, UEGs included |
