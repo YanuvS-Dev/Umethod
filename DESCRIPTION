@@ -1,7 +1,7 @@
 Package: Umethod
 Type: Package
 Title: Unique Marker Detection in Single-Cell Seurat Objects After Clustering
-Version: 1.1.0
+Version: 0.9.2
 Authors@R: 
     person("Yaniv", "Stein", email = "yanuv.stein@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-0331-772X"))

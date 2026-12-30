@@ -1,4 +1,4 @@
-# Umethod 1.1.0
+# Umethod 0.9.2 (2026-12-30)
 
 * `FindUniqueMarkers()` has a second optional test, `test = "PairMax"`: one-sided two-sample proportion tests of the target cluster against every other cluster. The p-value is the largest of them. The z-score test stays the default.
 * New function `MakeVisiumPanels()`, which draws one map for each signature on a Visium HD section.
